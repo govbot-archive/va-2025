@@ -1,0 +1,123 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1745",
+  "title": "Conflict of Interests Act, State and Local Government, etc.; personal interest in a transaction.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "State and Local Government Conflict of Interests Act and  General Assembly Conflicts of Interests Act; definition of 'personal  interest in a transaction.' Provides that a personal interest in a  transaction exists, for purposes of the State and Local Government Conflict of  Interests Act and the General Assembly Conflicts of  Interests Act, when a subject of a transaction is the spouse of the officer,  employee, or legislator, regardless of whether a financial benefit or liability  is accrued by the spouse as the result of such transaction."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-hb1745"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-08-2025 25103823D",
+      "date": "2025-01-04",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on General Laws",
+      "date": "2025-01-04",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (HB1745)",
+      "date": "2025-01-15",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Left in General Laws",
+      "date": "2025-02-04",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Vivian E. Watts",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Vivian E. Watts\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-08-2025 25103823D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/HB1745/text/HB1745",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-04",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: HB1745F122",
+      "links": [
+        {
+          "url": "https://lisdoc.blob.core.windows.net/filesdev/1020778.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/HB1745",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:50Z"
+  }
+}

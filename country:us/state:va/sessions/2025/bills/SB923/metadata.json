@@ -1,0 +1,192 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB923",
+  "title": "Virginia Water Protection Permit; interbasin transfers of water prohibited.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Virginia Water Protection Permit; interbasin transfers of  water prohibited. Prohibits the Department of Environmental Quality from  issuing a Virginia Water Protection Permit for a surface water withdrawal if more  than five percent of the nonconsumptive volume of such withdrawal will be  returned to a different major river basin, as defined in  the bill. The bill clarifies that such prohibition does not apply to any  lawful withdrawal in existence on July 1, 2025."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb923"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-08-2025 25101113D",
+      "date": "2025-01-06",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Agriculture, Conservation and Natural Resources",
+      "date": "2025-01-06",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (SB923)",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Reported from Agriculture, Conservation and Natural Resources with substitute and rereferred to Finance and Appropriations (14-Y 0-N)",
+      "date": "2025-01-28",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Committee substitute printed 25106156D-S1",
+      "date": "2025-01-28",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Rereferred to Finance and Appropriations",
+      "date": "2025-01-28",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (SB923)",
+      "date": "2025-01-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Left in Finance and Appropriations",
+      "date": "2025-02-05",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Stuart",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Stuart\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-08-2025 25101113D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB923/text/SB923",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-06",
+      "classification": ""
+    },
+    {
+      "note": "SB923S1",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB923/text/SB923S1",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-29",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: SB923F122",
+      "links": [
+        {
+          "url": "https://lisdoc.blob.core.windows.net/filesdev/1025164.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    },
+    {
+      "note": "Fiscal Impact Statement: SB923S1F122",
+      "links": [
+        {
+          "url": "https://lisdoc.blob.core.windows.net/filesdev/1034637.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB923",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:51Z"
+  }
+}

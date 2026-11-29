@@ -1,0 +1,573 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB919",
+  "title": "Private companies providing public transportation services; employee protections.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Private companies providing public  transportation services; employee protections. Requires the  governing body or transportation district commission  of any county or city that contracts with a private company to provide  transportation services to (i) require such company to provide any employee of  such company providing such services compensation  and benefits that are at a minimum equivalent to the compensation and benefits  provided to a public employee, as defined in the bill, with a position requiring  equivalent qualifications and (ii) if a county or city within such  transportation district has adopted an ordinance or resolution authorizing  collective bargaining by employees of such county or city, require such company  to enter into and adhere to a collective bargaining agreement."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb919"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-08-2025 25100149D",
+      "date": "2025-01-05",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Transportation",
+      "date": "2025-01-05",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (SB919)",
+      "date": "2025-01-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Rereferred from Transportation to Commerce and Labor (14-Y 0-N)",
+      "date": "2025-01-16",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Rereferred to Commerce and Labor",
+      "date": "2025-01-16",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Impact statement from CLG (SB919)",
+      "date": "2025-01-17",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Reported from Commerce and Labor and rereferred to Finance and Appropriations (9-Y 6-N)",
+      "date": "2025-01-24",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Rereferred to Finance and Appropriations",
+      "date": "2025-01-24",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Reported from Finance and Appropriations (10-Y 5-N)",
+      "date": "2025-01-29",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Rules suspended",
+      "date": "2025-01-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Constitutional reading dispensed (on 1st reading) (39-Y 0-N 1-A)",
+      "date": "2025-01-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Passed by for the day",
+      "date": "2025-01-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Read second time and engrossed",
+      "date": "2025-01-31",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Read third time and passed Senate (21-Y 19-N)",
+      "date": "2025-02-03",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage",
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Placed on Calendar",
+      "date": "2025-02-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Read first time",
+      "date": "2025-02-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Labor and Commerce",
+      "date": "2025-02-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Placed on Labor and Commerce Agenda",
+      "date": "2025-02-12",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Reported from Labor and Commerce with substitute (12-Y 10-N)",
+      "date": "2025-02-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Committee substitute printed 25106896D-H1",
+      "date": "2025-02-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (SB919)",
+      "date": "2025-02-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Read second time",
+      "date": "2025-02-17",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Read third time",
+      "date": "2025-02-18",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Labor and Commerce Substitute agreed to",
+      "date": "2025-02-18",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Engrossed by House - committee substitute",
+      "date": "2025-02-18",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Passed House with substitute (50-Y 47-N)",
+      "date": "2025-02-18",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "House substitute agreed to by Senate (23-Y 17-N)",
+      "date": "2025-02-19",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Reconsideration of House substitute agreed to by Senate (40-Y 0-N)",
+      "date": "2025-02-19",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "House substitute agreed to by Senate (21-Y 19-N)",
+      "date": "2025-02-19",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Enrolled",
+      "date": "2025-03-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "enrolled"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Bill text as passed Senate and House (SB919ER)",
+      "date": "2025-03-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Signed by Speaker",
+      "date": "2025-03-07",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Signed by President",
+      "date": "2025-03-10",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (SB919)",
+      "date": "2025-03-10",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Enrolled Bill Communicated to Governor on March 11, 2025",
+      "date": "2025-03-11",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "enrolled",
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Governor's Action Deadline 11:59 p.m., March 24, 2025",
+      "date": "2025-03-11",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Governor's Veto Received by Senate",
+      "date": "2025-03-24",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Vetoed by Governor",
+      "date": "2025-03-24",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-veto"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Passed by for the day",
+      "date": "2025-04-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Senate sustained Governor's veto",
+      "date": "2025-04-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "veto-override-failure"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Salim",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Salim\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-08-2025 25100149D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB919/text/SB919",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-05",
+      "classification": ""
+    },
+    {
+      "note": "Committee substitute printed 25106896D-H1",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB919/text/SB919H1",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-02-13",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: SB919F122",
+      "links": [
+        {
+          "url": "https://lisdoc.blob.core.windows.net/filesdev/1014563.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    },
+    {
+      "note": "Fiscal Impact Statement: SB919F195",
+      "links": [
+        {
+          "url": "https://lisdoc.blob.core.windows.net/filesdev/1022817.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    },
+    {
+      "note": "Fiscal Impact Statement: SB919H1F122",
+      "links": [
+        {
+          "url": "https://lisdoc.blob.core.windows.net/filesdev/1053475.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB919",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:51Z"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB952",
+  "title": "C-PACE loans; removes an exclusion for residential dwellings and condominiums.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "C-PACE loans; residential dwellings and condominiums. Removes an exclusion for residential dwellings with fewer than fivedwelling  units and condominium projects from certain requirementsrelated to a voluntary  special assessment lien that secures a loanfor the initial acquisition and  installation of clean energy, resiliency,or stormwater management  improvements."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-hb952"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; offered 01/10/24 24102406D",
+      "date": "2024-01-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Counties, Cities and Towns",
+      "date": "2024-01-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Assigned CC & T sub: Subcommittee #2",
+      "date": "2024-01-23",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Subcommittee recommends continuing to 2025 (8-Y 0-N)",
+      "date": "2024-01-25",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Continued to 2025 in Counties, Cities and Towns (Voice Vote)",
+      "date": "2024-01-26",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Left in Counties, Cities and Towns",
+      "date": "2024-11-18",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Lopez",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Lopez\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB952",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/HB952/text/HB952",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2024-01-22",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/HB952",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:49Z"
+  }
+}

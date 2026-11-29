@@ -1,0 +1,158 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB2579",
+  "title": "VRS; enhanced retirement benefits for 911 dispatchers, animal control officers, etc.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Virginia Retirement System; enhanced retirement benefits  for 911 dispatchers, animal control officers, and municipal park rangers. Allows local governments  to provide enhanced retirement benefits for hazardous duty service to (i)  full-time salaried 911 dispatchers, (ii) full-time animal control officers, and  (iii) sworn municipal park rangers qualifying as conservators of the peace. The  bill provides that such enhanced retirement benefits apply only to service  earned in such positions on or after July 1, 2026, but allows an employer, as  that term is defined in relevant law, to provide such enhanced retirement  benefits for service earned in such positions before July 1, 2026, in addition  to service earned on or after that date. The bill has a delayed effective date  of July 1, 2026."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-hb2579"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-13-2025 25101876D",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Prefiled and ordered printed; Offered 01-13-2025 25101876D",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Appropriations",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Left in Appropriations",
+      "date": "2025-02-04",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "A.C. Cordoza",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"A.C. Cordoza\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Mike A. Cherry",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mike A. Cherry\"}",
+      "organization_id": null
+    },
+    {
+      "name": "N. Baxter Ennis",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"N. Baxter Ennis\"}",
+      "organization_id": null
+    },
+    {
+      "name": "W. Chad Green",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"W. Chad Green\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Kim A. Taylor",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Kim A. Taylor\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB2579",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/HB2579/text/HB2579",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-13",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: HB2579F158",
+      "links": [
+        {
+          "url": "https://lisdoc.blob.core.windows.net/filesdev/1020776.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/HB2579",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:52Z"
+  }
+}

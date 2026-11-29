@@ -1,0 +1,165 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB2453",
+  "title": "Living Shoreline Grant Fund; established.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Living Shoreline Grant Fund established. Establishes  the Living Shoreline Grant Fund to be administered by the Marine Resources  Commission for the purpose of awarding grants to a local government or a federally  recognized tribe in the Commonwealth to match federal or other matching funds.  The bill requires such grants be used for the construction, renovation, or  improvement of living shorelines greater than 1.5 miles in any shore angle  direction. The bill requires the Commission to give priority to projects that (i) are located on public lands, (ii) demonstrate  the ability for the living shoreline to migrate upland over  time through documented control of upland properties, or (iii) are  identified as priorities in the Virginia Coastal Resilience Master Plan."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-hb2453"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-08-2025 25103427D",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Appropriations",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Assigned Approps sub: Commerce Agriculture & Natural Resources",
+      "date": "2025-01-20",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Placed on Appropriations Agenda",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (HB2453)",
+      "date": "2025-01-22",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Subcommittee recommends striking from the docket (8-Y 0-N)",
+      "date": "2025-01-22",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Placed on Appropriations Agenda",
+      "date": "2025-01-23",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Stricken from docket by Appropriations (22-Y 0-N)",
+      "date": "2025-01-24",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "M. Keith Hodges",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"M. Keith Hodges\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-08-2025 25103427D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/HB2453/text/HB2453",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-08",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: HB2453F122",
+      "links": [
+        {
+          "url": "https://lisdoc.blob.core.windows.net/filesdev/1026191.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/HB2453",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:51Z"
+  }
+}

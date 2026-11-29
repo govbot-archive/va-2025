@@ -1,0 +1,144 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB2737",
+  "title": "Real property tax; surviving spouses of members of armed forces who died in line of duty.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Real property tax exemption; surviving  spouses of members of the armed forces who died in the line of duty.  Authorizes localities by ordinance to provide a total exemption from real  property taxes regardless of assessed value beginning in tax  years beginning on and after January 1, 2025, for surviving spouses of  members of the armed forces who died in the line of duty. Under law effective  January 1, 2025, a total exemption is only allowed for such surviving spouses  for those dwellings in the locality with assessed values in the most recently  ended tax year that are not in excess of the average assessed value for such  year of a dwelling situated on property that is zoned as single family  residential."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-hb2737"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Presented and ordered printed 25104869D",
+      "date": "2025-01-17",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Finance",
+      "date": "2025-01-17",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Assigned Finance sub: Subcommittee #1",
+      "date": "2025-01-24",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Placed on Finance Agenda",
+      "date": "2025-01-24",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Impact statement from TAX (HB2737)",
+      "date": "2025-01-25",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Left in Finance",
+      "date": "2025-02-04",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Anne Ferrell Tata",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Anne Ferrell Tata\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Presented and ordered printed 25104869D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/HB2737/text/HB2737",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-17",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: HB2737F161",
+      "links": [
+        {
+          "url": "https://lisdoc.blob.core.windows.net/filesdev/1029554.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/HB2737",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:51Z"
+  }
+}

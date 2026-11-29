@@ -1,0 +1,925 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB2198",
+  "title": "Prescribed pediatric extended care centers; licensure, regulation.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Prescribed pediatric extended care  centers; licensure; regulation. Authorizes the Board of Health to  license prescribed pediatric extended care centers, defined as nonresidential health care service centers that provides  a link in the continuum of care for medically dependent or technologically  dependent children. The bill establishes the scope of services offered  by such centers and requirements for operation,  management, staffing, facilities, and maintenance and directs the Board to  promulgate regulations to implement the provisions of the bill."
+    },
+    {
+      "note": "SUMMARY AS PASSED HOUSE",
+      "abstract": "Prescribed pediatric extended care centers; licensure; regulation. Authorizes the State Board of Health to license prescribed pediatric extended care centers, defined as nonresidential health care service centers that provide a link in the continuum of care for medically dependent or technologically dependent children. The bill establishes the scope of services offered by such centers and requirements for operation, management, staffing, facilities, and maintenance and directs the Board to promulgate emergency regulations to implement the provisions of the bill."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-hb2198"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-13-2025 25101638D",
+      "date": "2025-01-07",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Health and Human Services",
+      "date": "2025-01-07",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Assigned sub: Health",
+      "date": "2025-01-20",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (HB2198)",
+      "date": "2025-01-22",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Placed on Health and Human Services Agenda",
+      "date": "2025-01-28",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Subcommittee recommends reporting with substitute and referring to Appropriations (8-Y 0-N)",
+      "date": "2025-01-29",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Placed on Health and Human Services Agenda",
+      "date": "2025-01-29",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Reported from Health and Human Services with substitute and referred to Appropriations (21-Y 0-N)",
+      "date": "2025-01-30",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Committee substitute printed 25106461D-H1",
+      "date": "2025-01-30",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Appropriations",
+      "date": "2025-01-30",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Assigned Approps sub: Health & Human Resources",
+      "date": "2025-01-30",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Placed on Appropriations Agenda",
+      "date": "2025-01-30",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (HB2198)",
+      "date": "2025-01-31",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Reported from Appropriations (22-Y 0-N)",
+      "date": "2025-01-31",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Read first time",
+      "date": "2025-02-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Read second time",
+      "date": "2025-02-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Health and Human Services Substitute agreed to",
+      "date": "2025-02-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Engrossed by House - committee substitute",
+      "date": "2025-02-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Read third time and passed House (97-Y 0-N)",
+      "date": "2025-02-04",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage",
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Reconsideration of passage agreed to by House",
+      "date": "2025-02-04",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Passed House (99-Y 0-N)",
+      "date": "2025-02-04",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Constitutional reading dispensed (on 1st reading)",
+      "date": "2025-02-05",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Education and Health",
+      "date": "2025-02-05",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Assigned Education sub: Health Professions",
+      "date": "2025-02-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Reported from Education and Health and rereferred to Finance and Appropriations (15-Y 0-N)",
+      "date": "2025-02-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Rereferred to Finance and Appropriations",
+      "date": "2025-02-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Reported from Finance and Appropriations with substitute (14-Y 0-N)",
+      "date": "2025-02-17",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Committee substitute printed 25107614D-S1",
+      "date": "2025-02-17",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (HB2198)",
+      "date": "2025-02-19",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Rules suspended",
+      "date": "2025-02-19",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Constitutional reading dispensed (on 2nd reading) (40-Y 0-N)",
+      "date": "2025-02-19",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Passed by for the day",
+      "date": "2025-02-19",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Read third time",
+      "date": "2025-02-20",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Finance and Appropriations Substitute agreed to",
+      "date": "2025-02-20",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Engrossed by Senate - committee substitute",
+      "date": "2025-02-20",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Passed Senate with substitute (39-Y 0-N)",
+      "date": "2025-02-20",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Reconsideration of Senate passage agreed to by Senate (39-Y 0-N)",
+      "date": "2025-02-20",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Passed Senate with substitute (39-Y 0-N)",
+      "date": "2025-02-20",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Senate substitute rejected by House (0-Y 96-N)",
+      "date": "2025-02-20",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Senate insisted on substitute (38-Y 0-N)",
+      "date": "2025-02-20",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Senate requested conference committee",
+      "date": "2025-02-20",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "House acceded to request",
+      "date": "2025-02-20",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Conferees appointed by House",
+      "date": "2025-02-20",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Delegates: McQuinn, Sickles, Wachsmann",
+      "date": "2025-02-20",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Conferees appointed by Senate",
+      "date": "2025-02-20",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Senators: Favola, Boysko, Pillion",
+      "date": "2025-02-20",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Amended by conference committee",
+      "date": "2025-02-22",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Conference report agreed to by Senate (40-Y 0-N)",
+      "date": "2025-02-22",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage-favorable"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Conference report agreed to by House (99-Y 0-N)",
+      "date": "2025-02-22",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage-favorable"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Enrolled",
+      "date": "2025-03-07",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "enrolled"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Bill text as passed House and Senate (HB2198ER)",
+      "date": "2025-03-07",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Enrolled bill reprinted 25106461D",
+      "date": "2025-03-07",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "enrolled"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (HB2198)",
+      "date": "2025-03-07",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Signed by Speaker",
+      "date": "2025-03-07",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Signed by President",
+      "date": "2025-03-10",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Enrolled Bill communicated to Governor on March 11, 2025",
+      "date": "2025-03-11",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "enrolled",
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Governor's Action Deadline 11:59 p.m., March 24, 2025",
+      "date": "2025-03-11",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Approved by Governor-Chapter 451 (Effective 07/01/26)",
+      "date": "2025-03-24",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Acts of Assembly Chapter text (CHAP0451)",
+      "date": "2025-03-24",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Delores L. McQuinn",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Delores L. McQuinn\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Nadarius E. Clark",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Nadarius E. Clark\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Kelly K. Convirs-Fowler",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Kelly K. Convirs-Fowler\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Rae Cousins",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Rae Cousins\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Michael B. Feggans",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Michael B. Feggans\"}",
+      "organization_id": null
+    },
+    {
+      "name": "C.E. Cliff Hayes, Jr.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"C.E. Cliff Hayes, Jr.\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Rozia A. Henson, Jr.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Rozia A. Henson, Jr.\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Michael J. Jones",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Michael J. Jones\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Karen Keys-Gamarra",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Karen Keys-Gamarra\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Destiny LeVere Bolling",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Destiny LeVere Bolling\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Marty Martinez",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Marty Martinez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Candi Mundon King",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Candi Mundon King\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Holly M. Seibold",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Holly M. Seibold\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Irene Shin",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Irene Shin\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Lamont Bagby",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Lamont Bagby\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jennifer B. Boysko",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jennifer B. Boysko\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Barbara A. Favola",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Barbara A. Favola\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-13-2025 25101638D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/HB2198/text/HB2198",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-07",
+      "classification": ""
+    },
+    {
+      "note": "Committee substitute printed 25106461D-H1",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/HB2198/text/HB2198H1",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-30",
+      "classification": ""
+    },
+    {
+      "note": "HB2198S1",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/HB2198/text/HB2198S1",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-02-18",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: HB2198F122",
+      "links": [
+        {
+          "url": "https://lisdoc.blob.core.windows.net/filesdev/1026472.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    },
+    {
+      "note": "Fiscal Impact Statement: HB2198H1F122",
+      "links": [
+        {
+          "url": "https://lisdoc.blob.core.windows.net/filesdev/1037520.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    },
+    {
+      "note": "Fiscal Impact Statement: HB2198S1F122",
+      "links": [
+        {
+          "url": "https://lisdoc.blob.core.windows.net/filesdev/1062197.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/HB2198",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:51Z"
+  }
+}

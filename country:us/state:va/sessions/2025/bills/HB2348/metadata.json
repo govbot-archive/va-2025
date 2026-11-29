@@ -1,0 +1,179 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB2348",
+  "title": "Virginia Residential Property Disclosure Act; flood-related disclosures.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Virginia Residential Property Disclosure Act; flood-related  disclosures. Requires the owner of residential real property located in the  Commonwealth who has actual knowledge that the dwelling unit is located within certain  flood hazard areas or floodplains to disclose such fact to the purchaser. The  bill also removes from the disclosure statement provided by the Real Estate  Board that is furnished to the purchaser of  residential real property that the owner makes no representation with respect  to whether the property is located in one or more special flood hazard areas."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-hb2348"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-08-2025 25101973D",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on General Laws",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Assigned GL sub: Housing/Consumer Protection",
+      "date": "2025-01-20",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Placed on General Laws Agenda",
+      "date": "2025-01-20",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Subcommittee recommends laying on the table (7-Y 1-N)",
+      "date": "2025-01-23",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (HB2348)",
+      "date": "2025-01-24",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Left in General Laws",
+      "date": "2025-02-05",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Phil M. Hernandez",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Phil M. Hernandez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "W. Chad Green",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"W. Chad Green\"}",
+      "organization_id": null
+    },
+    {
+      "name": "James W. Morefield",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"James W. Morefield\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Nadarius E. Clark",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Nadarius E. Clark\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-08-2025 25101973D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/HB2348/text/HB2348",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-08",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: HB2348F122",
+      "links": [
+        {
+          "url": "https://lisdoc.blob.core.windows.net/filesdev/1028364.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/HB2348",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:49Z"
+  }
+}

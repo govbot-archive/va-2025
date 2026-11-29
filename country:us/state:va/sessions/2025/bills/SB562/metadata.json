@@ -1,0 +1,121 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB562",
+  "title": "Captured coal mine methane; pilot program, renewable energy portfolio standard.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Pilot program for captured coal mine methane;renewable  energy portfolio standard. Directs the State CorporationCommission to  establish a pilot program for American Electric Power(Phase I Utility) and  Dominion Energy (Phase II Utility) to submitproposals to deploy electricity  generation from captured coal minemethane. Under the bill, reasonable and  prudent costs incurred underthe captured coal mine methane  project shall be recovered throughutility base rates. Additionally, the  bill provides that electricitygenerated using captured coal mine methane with  a non-combustionelectric generator under the captured coal  mine methane project shallbe considered an eligible resource for  purposes of the renewableenergy portfolio standard program."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb562"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; offered 01/10/24 24104626D",
+      "date": "2024-01-10",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Agriculture, Conservation and Natural Resources",
+      "date": "2024-01-10",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Impact statement from SCC (SB562)",
+      "date": "2024-01-20",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Continued to 2025 in Agriculture, Conservation and Natural Resources (14-Y 1-N)",
+      "date": "2024-01-23",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Left in Agriculture, Conservation and Natural Resources",
+      "date": "2024-11-18",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Hackworth",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Hackworth\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB562",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB562/text/SB562",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2024-01-11",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB562",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:50Z"
+  }
+}

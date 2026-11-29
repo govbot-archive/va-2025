@@ -1,0 +1,123 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB951",
+  "title": "Income tax, state; removes certain sunsets for standard deduction, etc.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Income tax; certain sunset repeals. Removes the sunset  for the standard deduction in the amount of $8,500 for individuals and $17,000  for married individuals that is currently set to expire beginning in taxable year  2026, and revert back to $3,000 for individuals and $6,000 for married  individuals. The bill also removes the taxable year 2026 sunset for the  partially refundable earned income tax credit that an individual or married  individuals may claim in an amount equal to 15 percent of the federal earned  income tax credit claimed for federal earned income tax purposes and removes the taxable year 2026 sunset for the elective  income tax on pass-through entities."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb951"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-08-2025 25102297D",
+      "date": "2025-01-06",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Finance and Appropriations",
+      "date": "2025-01-06",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Impact statement from TAX (SB951)",
+      "date": "2025-01-23",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Incorporated by Finance and Appropriations (SB782-Suetterlein) (15-Y 0-N)",
+      "date": "2025-01-28",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "McDougle",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"McDougle\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-08-2025 25102297D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB951/text/SB951",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-06",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: SB951F161",
+      "links": [
+        {
+          "url": "https://lisdoc.blob.core.windows.net/filesdev/1026933.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB951",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:49Z"
+  }
+}

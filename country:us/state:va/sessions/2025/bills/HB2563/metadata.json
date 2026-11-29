@@ -1,0 +1,151 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB2563",
+  "title": "Assisted conception; certain medical treatments, written contract required.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Assisted conception; certain medical treatments; written  contract required. Provides that the laws governing abortion shall not be  construed to prohibit or limit the access to and use of (i) in vitro fertilization  or any other method of assisted conception or (ii) any  other medical treatment or intervention used to assist in the conception of a  pregnancy or to maintain such a pregnancy. The bill further provides that,  beginning the in vitro fertilization process, the genetic parents, if known to  each other, shall enter into a written contract stipulating to the disposition  of any embryo created for the intended use in such process. The bill specifies  that such contract shall include provisions regarding the cryopreservation,  disposal, and control of any such embryo in the event of the death or  incarceration of one or more of the genetic parents or the divorce of the  genetic parents, if applicable."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-hb2563"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-13-2025 25103437D",
+      "date": "2025-01-12",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Health and Human Services",
+      "date": "2025-01-12",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Placed on Health and Human Services Agenda",
+      "date": "2025-01-20",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Referred from Health and Human Services and referred to Courts of Justice (Voice Vote)",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Referred to Committee for Courts of Justice",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Left in Courts of Justice",
+      "date": "2025-02-04",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Kim A. Taylor",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Kim A. Taylor\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Ellen H. Campbell",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ellen H. Campbell\"}",
+      "organization_id": null
+    },
+    {
+      "name": "W. Chad Green",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"W. Chad Green\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-13-2025 25103437D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/HB2563/text/HB2563",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-12",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/HB2563",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:49Z"
+  }
+}

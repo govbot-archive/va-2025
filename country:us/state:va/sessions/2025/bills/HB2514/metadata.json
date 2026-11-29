@@ -1,0 +1,145 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB2514",
+  "title": "Income tax, state; tax credit for eligible small business advertising in local newspapers and media.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Income tax credit; advertising in local newspapers and  media. Creates, for taxable years 2025 through 2029, a nonrefundable income  tax credit for eligible small businesses with fewer than 50 employees for  certain expenses incurred for local media advertising in a local newspaper or  in a broadcast of a local radio or television station. The credit is equal to (i) for the first taxable year in which the credit is  claimed, the lesser of 80 percent of the actual amounts paid or incurred for  qualified local media advertising expenses or $4,000 and  (ii) in subsequent taxable years, the lesser of 50 percent of the actual  amounts paid or incurred for qualified local media advertising expenses during  such taxable year or $2,000. The credit includes an aggregate cap of $10  million per taxable year."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-hb2514"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-08-2025 25102644D",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Finance",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Impact statement from TAX (HB2514)",
+      "date": "2025-01-24",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Assigned Finance sub: Subcommittee #2",
+      "date": "2025-01-24",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Placed on Finance Agenda",
+      "date": "2025-01-25",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Left in Finance",
+      "date": "2025-02-04",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Alfonso H. Lopez",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Alfonso H. Lopez\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-08-2025 25102644D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/HB2514/text/HB2514",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-08",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: HB2514F161",
+      "links": [
+        {
+          "url": "https://lisdoc.blob.core.windows.net/filesdev/1028375.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/HB2514",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:52Z"
+  }
+}

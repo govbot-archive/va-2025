@@ -1,0 +1,131 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB459",
+  "title": "Income tax, state; rolling conformity.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Income tax; rolling conformity. Providesthat when  Virginia does not conform on a rolling basis to federaltax laws due to any  changes in a single act of Congress with an impactof more than $15 million on  revenues in the year in which the amendmentwas enacted or any of the next four  years, such nonconformity shallnot be considered for purposes of calculating  the nonconformity thresholdfor all amendments in a year with a cumulative  projected impact ofmore than $75 million in the year in which the amendments  were enactedor any of the next four years."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb459"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; offered 01/10/24 24101327D",
+      "date": "2024-01-09",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Finance and Appropriations",
+      "date": "2024-01-09",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Impact statement from TAX (SB459)",
+      "date": "2024-01-16",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Senate subcommittee amendments and substitutes offered",
+      "date": "2024-02-06",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Continued to 2025 in Finance and Appropriations (13-Y 2-N)",
+      "date": "2024-02-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Left in Finance and Appropriations",
+      "date": "2024-11-19",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Marsden",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Marsden\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB459",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB459/text/SB459",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2024-01-11",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB459",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:49Z"
+  }
+}

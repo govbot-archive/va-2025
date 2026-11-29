@@ -1,0 +1,660 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB1371",
+  "title": "Gift certificates; prohibits imposition of a dormancy fee, etc.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Gift certificates; fees; expiration. Prohibits the  imposition of a dormancy fee, an inactivity charge or fee, or a service fee  with respect to a gift certificate, unless certain requirements of the bill are  met, including disclosure requirements. The bill also prohibits the sale or  issuance of a gift certificate that is subject to an expiration date, unless  the expiration date is not earlier than five years  since the gift certificate was issued or funds were last loaded to the gift  certificate and if the terms of expiration are clearly and conspicuously  stated."
+    },
+    {
+      "note": "SUMMARY AS PASSED SENATE",
+      "abstract": "Gift certificates; fees; expiration. Prohibits the imposition of a dormancy fee, an inactivity charge or fee, or a service fee with respect to a gift certificate, unless certain requirements of the bill are met. The bill also prohibits the sale or issuance of a gift certificate that is subject to an expiration date that is earlier than five years after the gift certificate was issued or funds were last loaded to the gift certificate."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb1371"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-13-2025 25103377D",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Commerce and Labor",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Reported from Commerce and Labor with substitute (15-Y 0-N)",
+      "date": "2025-01-27",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Committee substitute printed 25105305D-S1",
+      "date": "2025-01-27",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Rules suspended",
+      "date": "2025-01-29",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Constitutional reading dispensed (on 1st reading) (38-Y 0-N)",
+      "date": "2025-01-29",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Passed by for the day",
+      "date": "2025-01-29",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (SB1371)",
+      "date": "2025-01-29",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Read second time",
+      "date": "2025-01-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Reading of substitute waived",
+      "date": "2025-01-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Commerce and Labor                                           Substitute  agreed to",
+      "date": "2025-01-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Rules suspended",
+      "date": "2025-01-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Engrossed by Senate - committee substitute",
+      "date": "2025-01-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Constitutional reading dispensed (on 3rd reading) (39-Y 1-N)",
+      "date": "2025-01-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Passed Senate (40-Y 0-N)",
+      "date": "2025-01-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Placed on Calendar",
+      "date": "2025-02-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Read first time",
+      "date": "2025-02-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Labor and Commerce",
+      "date": "2025-02-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Assigned L & C sub: Subcommittee #2",
+      "date": "2025-02-04",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Placed on Labor and Commerce Agenda",
+      "date": "2025-02-10",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Subcommittee recommends reporting (8-Y 0-N)",
+      "date": "2025-02-11",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Placed on Labor and Commerce Agenda",
+      "date": "2025-02-12",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Reported from Labor and Commerce (12-Y 10-N)",
+      "date": "2025-02-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Read second time",
+      "date": "2025-02-17",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Read third time",
+      "date": "2025-02-18",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Passed by for the day",
+      "date": "2025-02-18",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Passed by temporarily",
+      "date": "2025-02-19",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Read third time",
+      "date": "2025-02-19",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Passed House (63-Y 33-N)",
+      "date": "2025-02-19",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Enrolled",
+      "date": "2025-03-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "enrolled"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Bill text as passed Senate and House (SB1371ER)",
+      "date": "2025-03-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Signed by Speaker",
+      "date": "2025-03-07",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Signed by President",
+      "date": "2025-03-10",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Enrolled Bill Communicated to Governor on March 11, 2025",
+      "date": "2025-03-11",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "enrolled",
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Governor's Action Deadline 11:59 p.m., March 24, 2024",
+      "date": "2025-03-11",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (SB1371)",
+      "date": "2025-03-20",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Governor's recommendation received by Senate",
+      "date": "2025-03-24",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "executive-veto-line-item"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Governor's Recommendation",
+      "date": "2025-03-24",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Senate concurred in Governor's recommendation (40-Y 0-N)",
+      "date": "2025-04-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "House concurred in Governor's recommendation (76-Y 20-N)",
+      "date": "2025-04-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Governor's recommendation adopted",
+      "date": "2025-04-02",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Reenrolled",
+      "date": "2025-04-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "enrolled"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Reenrolled bill text (SB1371ER2)",
+      "date": "2025-04-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "enrolled"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Signed by President as reenrolled",
+      "date": "2025-04-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "enrolled",
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Signed by Speaker as reenrolled",
+      "date": "2025-04-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "enrolled",
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Enacted, Chapter 629 (Effective 07/01/2025)",
+      "date": "2025-04-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "became-law"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Acts of Assembly Chapter text (CHAP0629)",
+      "date": "2025-04-02",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Kannan Srinivasan",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Kannan Srinivasan\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Bill DeSteph",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Bill DeSteph\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Luther Cifers, III",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Luther Cifers, III\"}",
+      "organization_id": null
+    },
+    {
+      "name": "David R. Suetterlein",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"David R. Suetterlein\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-13-2025 25103377D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB1371/text/SB1371",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-13",
+      "classification": ""
+    },
+    {
+      "note": "SB1371S1",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB1371/text/SB1371S1",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-28",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: SB1371F122",
+      "links": [
+        {
+          "url": "https://lisdoc.blob.core.windows.net/filesdev/1022868.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    },
+    {
+      "note": "Fiscal Impact Statement: SB1371S1F122",
+      "links": [
+        {
+          "url": "https://lisdoc.blob.core.windows.net/filesdev/1033740.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB1371",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:52Z"
+  }
+}

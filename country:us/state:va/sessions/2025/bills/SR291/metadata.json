@@ -1,0 +1,165 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SR291",
+  "title": "Nominating persons to be elected to general district court judgeships.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "resolution"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Nominating persons to be elected to  general district court judgeships."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sr291"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Presented and ordered printed 25107819D",
+      "date": "2025-02-19",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Referred to Committee for Courts of Justice",
+      "date": "2025-02-19",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Discharged from Courts of Justice",
+      "date": "2025-02-19",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Readings waived",
+      "date": "2025-02-19",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Agreed to by Senate by voice vote",
+      "date": "2025-02-19",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Election by Senate (40-Y 0-N)",
+      "date": "2025-02-19",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Rules suspended (40-Y 0-N)",
+      "date": "2025-02-19",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Bill text as passed Senate (SR291ER)",
+      "date": "2025-02-20",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Surovell",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Surovell\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Presented and ordered printed 25107819D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SR291/text/SR291",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-02-19",
+      "classification": ""
+    },
+    {
+      "note": "SR291ER",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SR291/text/SR291ER",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-02-20",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SR291",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:50Z"
+  }
+}

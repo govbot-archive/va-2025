@@ -1,0 +1,143 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB2763",
+  "title": "Prostitution; increases penalties for a third or subsequent offense of solicitation from an adult.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Prostitution; solicitation; penalties. Increases from a  Class 1 misdemeanor to a Class 6 felony the penalty for a third or subsequent  offense of solicitation of prostitution from an adult. The bill also makes it a  Class 5 felony to solicit prostitution from any minor. Under current law, any  person who solicits prostitution from a minor is guilty of a Class 6 felony if  the minor is 16 years of age or older or a Class 5 felony if the minor is  younger than 16 years of age. Finally, the bill increases the fines for certain  offenses related to sex trafficking from $100 to $1,000 and from $500 to  $2,500, respectively."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-hb2763"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Presented and ordered printed 25101200D",
+      "date": "2025-01-17",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Referred to Committee for Courts of Justice",
+      "date": "2025-01-17",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Impact statement from VCSC (HB2763)",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (HB2763)",
+      "date": "2025-01-23",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Left in Courts of Justice",
+      "date": "2025-02-04",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Mark L. Earley, Jr.",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Mark L. Earley, Jr.\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Presented and ordered printed 25101200D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/HB2763/text/HB2763",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-17",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: HB2763F160",
+      "links": [
+        {
+          "url": "https://lisdoc.blob.core.windows.net/filesdev/1024873.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    },
+    {
+      "note": "Fiscal Impact Statement: HB2763F122",
+      "links": [
+        {
+          "url": "https://lisdoc.blob.core.windows.net/filesdev/1027016.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/HB2763",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:50Z"
+  }
+}

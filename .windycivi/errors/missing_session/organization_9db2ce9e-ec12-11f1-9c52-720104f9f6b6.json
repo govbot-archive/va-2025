@@ -1,0 +1,14 @@
+{
+  "name": "House",
+  "classification": "lower",
+  "parent_id": "9db2aaa4-ec12-11f1-9c52-720104f9f6b6",
+  "links": [],
+  "sources": [],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB2492",
+  "title": "Motor vehicle accidents; actions brought by uninsured motorists, limited damages.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Motor vehicle accidents; actions brought by uninsured  motorists; limited damages. Places limits on the amount of recoverable  damages in a motor vehicle accident resulting in personal injury or property damage  when the person injured or whose property was damaged is an uninsured motorist.  The bill provides that the limits do not apply if (i) the tortfeasor was driving under the influence of  drugs or alcohol, (ii) the tortfeasor failed to stop  and report the injury or damage after such accident,  or (iii) the injury or damage was a result of an intentional act taken by the  tortfeasor to injure the person or damage such person's property."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-hb2492"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-08-2025 25104151D",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Referred to Committee for Courts of Justice",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Placed on Courts of Justice Agenda",
+      "date": "2025-01-24",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Stricken from docket by Courts of Justice (22-Y 0-N)",
+      "date": "2025-01-24",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Eric R. Zehr",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Eric R. Zehr\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-08-2025 25104151D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/HB2492/text/HB2492",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-08",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/HB2492",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:52Z"
+  }
+}

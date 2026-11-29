@@ -1,0 +1,111 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SJ1",
+  "title": "Constitutional amendment; fundamental right to reproductive freedom (first reference).",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "joint resolution"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Constitutional amendment (first reference);fundamental  right to reproductive freedom. Provides that everyindividual has the  fundamental right to reproductive freedom andthat the right to make and  effectuate one's own decisions about allmatters related to one's pregnancy  cannot be denied, burdened, orotherwise infringed upon by the Commonwealth,  unless justified bya compelling state interest and achieved by the least  restrictivemeans. The amendment prohibits the Commonwealth from penalizing, prosecuting, or otherwise taking adverse action against an individualfor  exercising the individual's right to reproductive  freedom orfor aiding another  individual in the exercise of such right, unlessjustified by a compelling  state interest."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sj1"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; offered 01/10/24 24100511D",
+      "date": "2023-11-20",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Privileges and Elections",
+      "date": "2023-11-20",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Continued to 2025 in Privileges and Elections (14-Y 0-N)",
+      "date": "2024-01-16",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Left in Privileges and Elections",
+      "date": "2024-11-19",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Boysko",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Boysko\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SJ1",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SJ1/text/SJ1",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2024-01-10",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SJ1",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:51Z"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB565",
+  "title": "Voter registration; registration of Department of Motor Vehicles customers, automatic update.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Voter registration; registration of Departmentof Motor  Vehicles customers; automatic update. Provides thatthe information  gathered by the Department of Motor Vehicles fora person  who indicates that he is already  registered to vote isto be automatically transmitted to the Department of  Elections forthe purpose of updating an existing voter registration record.  Undercurrent law, a person must be presented with  the option to declineto have his information transmitted to the Department of  Electionsbefore such information may be transmitted."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-hb565"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; offered 01/10/24 24103106D",
+      "date": "2024-01-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Privileges and Elections",
+      "date": "2024-01-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Impact statement from DPB (HB565)",
+      "date": "2024-02-01",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Continued to 2025 in Privileges and Elections (Voice Vote)",
+      "date": "2024-02-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Left in Privileges and Elections",
+      "date": "2024-11-18",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Askew",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Askew\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB565",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/HB565/text/HB565",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2024-01-16",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/HB565",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:49Z"
+  }
+}

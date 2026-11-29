@@ -1,0 +1,171 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB1136",
+  "title": "Local anti-rent gouging authority; civil penalty.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Local anti-rent gouging authority; civil penalty. Provides  that any locality may by ordinance adopt anti-rent gouging provisions. The bill  provides for notice and a public hearing prior to the adoption of such  ordinance and specifies that all landlords who are under the ordinance may be  required to give at least two months' written notice of a rent increase and  cannot increase the rent by more than the locality's calculated allowance, not  to exceed three percent, and states that such  allowance is effective for a 12-month period beginning July 1 each year. The  bill requires the locality to publish such allowance on its website by June 1  of each year. Certain facilities, as outlined in the bill, are exempt from such  ordinance. The bill also requires a locality to establish an anti-rent gouging  board to establish rules and procedures by which  landlords may apply for and be granted exemptions from the rent increase limits  set by the ordinance or delegate such duties and functions  to an existing local board, department, or agency. Finally, the bill  provides that a locality shall establish a civil  penalty for failure to comply with the requirements set out in its ordinance."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb1136"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-08-2025 25101933D",
+      "date": "2025-01-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Local Government",
+      "date": "2025-01-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Rereferred from Local Government and rereferred to General Laws and Technology (14-Y 0-N)",
+      "date": "2025-01-27",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Rereferred to General Laws and Technology",
+      "date": "2025-01-27",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Failed to report from General Laws and Technology with amendments (6-Y 6-N 3-A)",
+      "date": "2025-01-29",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-failure"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Jennifer B. Boysko",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jennifer B. Boysko\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Saddam Azlan Salim",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Saddam Azlan Salim\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Lashrecse D. Aird",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Lashrecse D. Aird\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Kannan Srinivasan",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Kannan Srinivasan\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Irene Shin",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Irene Shin\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-08-2025 25101933D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB1136/text/SB1136",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-07",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Amendment: SB1136ASC1",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB1136/text/SB1136ASC1",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB1136",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:52Z"
+  }
+}

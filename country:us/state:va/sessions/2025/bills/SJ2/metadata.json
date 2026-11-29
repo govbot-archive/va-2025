@@ -1,0 +1,111 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SJ2",
+  "title": "Constitutional amendment; qualifications of voters, right to vote, persons not entitled to vote.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "joint resolution"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Constitutional amendment (first reference);qualifications  of voters; right to vote; persons not entitled tovote.  Provides that every person who meets the qualificationsof voters set forth in  the Constitution of Virginia shall have thefundamental right to vote in the Commonwealth and  that such rightshall not be abridged by law, except for persons who have been  convictedof a felony and persons who have been adjudicated to lack the  capacityto understand the act of voting. A person who has been convicted ofa  felony shall not be entitled to vote during any period of incarcerationfor  such felony conviction, but upon release from incarceration forthat felony  conviction and without further action required of him,such person shall be invested with all political rights,  includingthe right to vote. Currently, in order to be  qualified to vote aperson convicted of a felony must have his civil rights  restoredby the Governor or other appropriate authority. The amendment also provides that a person adjudicated by a court of  competent jurisdictionas lacking the capacity to understand the act of  voting shall notbe entitled to vote during this period of  incapacity until his capacityhas been reestablished as prescribed by  law. Currently, the Constitutionof Virginia  provides that a person who has been adjudicated to bementally incompetent is  not qualified to vote until his competencyis reestablished."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sj2"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; offered 01/10/24 24100014D",
+      "date": "2023-11-20",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Privileges and Elections",
+      "date": "2023-11-20",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Continued to 2025 in Privileges and Elections (14-Y 0-N)",
+      "date": "2024-01-16",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Left in Privileges and Elections",
+      "date": "2024-11-19",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Locke",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Locke\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SJ2",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SJ2/text/SJ2",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2024-01-25",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SJ2",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:50Z"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB1073",
+  "title": "Voter registration; verification of social security numbers, provisional registration status.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Voter registration; verification of social security  numbers; provisional registration status. Requires the general registrar to verify that the name, date of birth, and  social security number provided by an applicant on the voter registration  application match the information on file in the Social Security Administration  database or any other database approved by the State  Board of Elections before registering such applicant. The  bill specifies that if the information provided by the applicant does  not match the information on file in such database,  the applicant (i) is provisionally registered to vote and notified as to what  steps are needed to be fully registered to vote and (ii) is permitted to vote  by provisional ballot but such ballot shall not be counted until the voter  presents certain information. The bill also requires the general registrar to verify annually no later than August 1 that  the name, date of birth, and social security number in the registration record  of each registered voter in the registrar's jurisdiction match the information  on file with the Social Security Administration or any  other database approved by the State Board and, in accordance with current law,  to initiate the cancellation of the registration of any voter whose  registration record information does not match such  database information. The State Board is authorized by the  bill to approve the use of any government database to the extent required  to enable each general registrar to carry out the provisions of the bill and to promulgate  rules for the use of such database. The bill requires the  Department of Elections to provide each general registrar access to the Social Security Administration  database and any other database approved by the State Board  and to enter into any agreement with any federal or state agency to  facilitate such access. The bill has a delayed effective  date of July 1, 2027."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb1073"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-08-2025 25102276D",
+      "date": "2025-01-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Privileges and Elections",
+      "date": "2025-01-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Passed by indefinitely in Privileges and Elections (8-Y 7-N)",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "deferral"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Mark J. Peake",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Mark J. Peake\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Tara A. Durant",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Tara A. Durant\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-08-2025 25102276D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB1073/text/SB1073",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-07",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB1073",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:50Z"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB749",
+  "title": "K-12 schools and institutions of higher education; student participation in women's sports; civil cause of action.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "K-12 schools and institutions of higher  education; student participation  in women's sports; civil cause of action. Requires each  interscholastic, intercollegiate, intramural, or club athletic team or sport  sponsored by a public school, or any other school that is a member of the  Virginia High School League, or by a public institution of higher education to  be expressly designated as one of the following based on the biological sex of  the students who participate on the team or in the sport: (i) males, men, or  boys; (ii) females, women, or girls; or (iii) coed or mixed if participation on  such team or sport is open to both males and females. The  bill requires that the biological sex of any student seeking to participate on  such an expressly designated team be affirmed by a signed physician's  statement. The bill prohibits any such team or sport that is expressly  designated for females from being open to students whose biological sex is  male.   The bill prohibits any government entity, licensing or  accrediting organization, or athletic association or organization from  entertaining a complaint, opening an investigation, or taking any other adverse  action against any such school or institution of higher education based on a  violation of the provisions of the bill and creates a cause of action for any  school or institution of higher education that suffers harm as a result of a  violation of the bill. Finally, the bill creates a civil cause of action for  any student who suffers harm as a result of a  knowing violation of a provision of the bill by a school or institution or as a  result of the student's reporting a violation of a provision of the bill by a  school, institution, athletic association, or organization."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb749"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-08-2025 25100377D",
+      "date": "2024-12-01",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Education and Health",
+      "date": "2024-12-01",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Assigned Education sub: Public Education",
+      "date": "2025-01-16",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Passed by indefinitely in Education and Health (9-Y 6-N)",
+      "date": "2025-01-23",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "deferral"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Mulchi",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Mulchi\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-08-2025 25100377D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB749/text/SB749",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2024-12-01",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: SB749F122",
+      "links": [
+        {
+          "url": "https://lisdoc.blob.core.windows.net/filesdev/1020656.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB749",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:52Z"
+  }
+}

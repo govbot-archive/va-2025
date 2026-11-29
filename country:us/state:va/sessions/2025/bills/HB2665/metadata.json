@@ -1,0 +1,156 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB2665",
+  "title": "Electric utilities; rate cps, Commission on Electric Utility Regulation, utility rate reviews.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Electric utilities; rate caps; Commission on Electric  Utility Regulation; utility rate reviews. Requires the State Corporation  Commission to establish capped rates for Appalachian Power. The bill requires the  capped rates to be the rates in effect for each Phase I  electric utility as of July 1, 2025. The bill authorizes the Commission to  adjust such capped rates in connection with the electric  utility's recovery of fuel and purchased power costs. The bill's capped  rates expire on July 1, 2027.  The bill requires the Commission on Electric Utility  Regulation (the Commission) to review and make  recommendations regarding certain petitions filed by Appalachian Power with the State Corporation Commission. For each such review, the bill requires the  Commission to convene a subcommittee that includes one nonlegislative  citizen member from each planning district commission within the Phase I  Utility's service territory, each of whom is  appointed by the relevant planning district commission.  The Commission shall submit its recommendation to the State Corporation  Commission no later than 90 days following the date such petition is filed. The  bill prohibits the Commission from adopting any  recommendation if a majority of the members of the subcommittee vote against the recommendation. The bill requires the State Corporation Commission to consider the  recommendations of the Commission."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-hb2665"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Presented and ordered printed 25105010D",
+      "date": "2025-01-15",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Labor and Commerce",
+      "date": "2025-01-15",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Left in Labor and Commerce",
+      "date": "2025-02-05",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "James W. Morefield",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"James W. Morefield\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Sam Rasoul",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Sam Rasoul\"}",
+      "organization_id": null
+    },
+    {
+      "name": "T. Travis Hackworth",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"T. Travis Hackworth\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jason S. Ballard",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jason S. Ballard\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Chris Obenshain",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Chris Obenshain\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Eric Phillips",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Eric Phillips\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Todd E. Pillion",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Todd E. Pillion\"}",
+      "organization_id": null
+    },
+    {
+      "name": "William M. Stanley, Jr.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"William M. Stanley, Jr.\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Presented and ordered printed 25105010D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/HB2665/text/HB2665",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-15",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/HB2665",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:50Z"
+  }
+}

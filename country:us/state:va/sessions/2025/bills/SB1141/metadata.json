@@ -1,0 +1,119 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB1141",
+  "title": "U.S. Immigration and Customs Enforcement; transfer of certain incarcerated persons.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Transfer of certain incarcerated persons to U.S. Immigration and Customs Enforcement. Requires  the Director of the Department of Corrections,  sheriff, or other official in charge of the facility in which an alien is  incarcerated to, upon receipt of a detainer from U.S. Immigration and Customs  Enforcement, (i) provide U.S. Immigration and Customs Enforcement with  prerelease notification of such alien's release and (ii) upon request of U.S. Immigration and Customs Enforcement,  transfer custody of the alien to U.S. Immigration and Customs Enforcement upon  such alien's release, which shall occur no more than five days prior to the  date that he would otherwise be released from custody. Current law states that the Director, sheriff, or other official in charge  of the facility may transfer such incarcerated person upon receipt of a  detainer."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb1141"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-08-2025 25104245D",
+      "date": "2025-01-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Referred to Committee for Courts of Justice",
+      "date": "2025-01-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Passed by indefinitely in Courts of Justice (8-Y 7-N)",
+      "date": "2025-02-03",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "deferral"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Glen H. Sturtevant, Jr.",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Glen H. Sturtevant, Jr.\"}",
+      "organization_id": null
+    },
+    {
+      "name": "J.D. \"Danny\" Diggs",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"J.D. \\\"Danny\\\" Diggs\"}",
+      "organization_id": null
+    },
+    {
+      "name": "W. Chad Green",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"W. Chad Green\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-08-2025 25104245D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB1141/text/SB1141",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-07",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB1141",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:51Z"
+  }
+}

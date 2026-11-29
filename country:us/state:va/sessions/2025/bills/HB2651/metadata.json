@@ -1,0 +1,154 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB2651",
+  "title": "Charitable gaming; definition of poker events.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Charitable gaming; poker events. Defines poker event  for the purposes of charitable gaming to mean a Texas Hold'em poker game or  Texas Hold'em poker tournament in which (i) a schedule of fixed and variable fees  for entry into the poker event and the number of chips received for such fees  is established and posted; (ii) rebuys, reentries, and add-ons are permitted  without limitation; (iii) chips with cash value are permitted to be used; (iv)  games and tournaments may be run concurrently; (v) no limit applies to how many  poker events occur during the time listed on the permit for such poker event; and (vi) a seating fee may be charged at a rate of up to  $8 up to once every 30 minutes. The bill requires any qualified organization  that conducts any poker event to use at least 20 percent of its poker adjusted  gross receipts, defined in the bill, from the conduct of Texas Hold'em poker  tournaments for (a) those lawful religious, charitable, community, or  educational purposes for which the organization is specifically chartered or  organized or (b) those expenses related to the acquisition, construction,  maintenance, or repair of any interest in real property involved in the  operation of the organization and used for lawful religious, charitable,  community, or educational purposes. The bill also outlines certain specifics  related to the conduct of poker events, including remuneration to operators and  tips or gratuities paid to dealers and employees of such operators."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-hb2651"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Presented and ordered printed 25104035D",
+      "date": "2025-01-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on General Laws",
+      "date": "2025-01-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (HB2651)",
+      "date": "2025-01-17",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Assigned GL sub: ABC/Gaming",
+      "date": "2025-01-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Placed on General Laws Agenda",
+      "date": "2025-01-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Subcommittee recommends striking from the docket (8-Y 0-N)",
+      "date": "2025-01-28",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Left in General Laws",
+      "date": "2025-02-05",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Michael J. Jones",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Michael J. Jones\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Presented and ordered printed 25104035D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/HB2651/text/HB2651",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-14",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: HB2651F122",
+      "links": [
+        {
+          "url": "https://lisdoc.blob.core.windows.net/filesdev/1022349.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/HB2651",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:49Z"
+  }
+}

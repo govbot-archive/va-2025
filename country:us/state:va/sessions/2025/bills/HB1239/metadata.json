@@ -1,0 +1,133 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1239",
+  "title": "Unaccompanied homeless youth; consent to surgical or medical care.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Unaccompanied homeless youth; consent to surgicalor medical care. Provides that except for the purposes of sexualsterilization or abortion, a minor who is 14 years of age  or olderand who is an unaccompanied homeless youth shall be deemed an adult for the purpose of consenting to surgical or medical examinationor treatment,  including dental examination and treatment, for himselfor his minor child. The  bill describes evidence sufficient to determinethat a minor is an  unaccompanied homeless youth and provides thatno health care provider shall be  liable for any civil or criminalaction for providing surgical or medical  treatment to an unaccompaniedhomeless youth or his minor child without first  obtaining the consentof his parent or guardian provided in accordance with the law, withthe exception of liability for negligence in the diagnosis or treatmentof such unaccompanied homeless  youth."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-hb1239"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; offered 01/10/24 24103897D",
+      "date": "2024-01-10",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Health and Human Services",
+      "date": "2024-01-10",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Assigned sub: Health",
+      "date": "2024-01-23",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Subcommittee recommends continuing to 2025 (Voice Vote)",
+      "date": "2024-02-01",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Continued to 2025  in Health and Human Services (Voice Vote)",
+      "date": "2024-02-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Left in Health and Human Services",
+      "date": "2024-11-18",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Rodney T. Willett",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Rodney T. Willett\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB1239",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/HB1239/text/HB1239",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2024-01-19",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/HB1239",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:51Z"
+  }
+}

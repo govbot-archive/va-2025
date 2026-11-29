@@ -1,0 +1,131 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB571",
+  "title": "Synthetic media; expands applicability of provisions related to defamation, etc., penalty.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Synthetic media; penalty. Expands the applicabilityof provisions related to defamation, slander, and libel to  includesynthetic media, defined in the bill. The bill  makes it a Class 1misdemeanor for any person to  generate, create, or use or cause tobe generated, created, or used any deceptive  audio or visual media,defined in the bill, for the purpose of committing a  criminal offenseinvolving fraud. The bill creates a  rebuttable presumption that suchdeceptive audio or visual media was generated  or created for thepurpose of committing such criminal offense if such deceptive audioor visual media is subsequently used  as part of a plan or courseof conduct to commit such criminal offense. The  bill also authorizesthe individual depicted in the deceptive audio or visual  media tobring a civil action against the person who violates such prohibition to recover actual damages, reasonable attorney fees,  and such otherrelief as the court determines to be appropriate. The bill  directsthe Attorney General to convene a work group  to study and make recommendationson the current  enforcement of laws related to the use of deceptive audio or visual media, including deepfakes, and any  further actionneeded to address the issue of such  use in fraudulent acts."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb571"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; offered 01/10/24 24105058D",
+      "date": "2024-01-10",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Referred to Committee for Courts of Justice",
+      "date": "2024-01-10",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Impact statement from DPB (SB571)",
+      "date": "2024-02-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Senate committee, floor amendments and substitutes offered",
+      "date": "2024-02-12",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Continued to 2025 in Courts of Justice (14-Y 0-N)",
+      "date": "2024-02-12",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Left in Courts of Justice",
+      "date": "2024-11-19",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Ebbin",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Ebbin\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB571",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB571/text/SB571",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2024-02-12",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB571",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:52Z"
+  }
+}

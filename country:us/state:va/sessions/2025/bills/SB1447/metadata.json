@@ -1,0 +1,102 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB1447",
+  "title": "Health insurance; coverage for at-home blood pressure monitors, report.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Health insurance; coverage for at-home  blood pressure monitors. Requires health insurers, health maintenance  organizations, and corporations providing health care coverage subscription  contracts to provide coverage for at-home blood pressure monitors to  individuals who (i) have a diagnosis of hypertension, (ii) are at risk of  developing hypertension, or (iii) have been recommended for at-home blood  pressure monitoring by a licensed health care  provider. The coverage provided under the bill shall not be subject to any  copayment or fees for an at-home blood pressure monitor. The bill directs the  Bureau of Insurance, in consultation with the Department of Health, to  establish guidelines for implementing the coverage required by the bill, to  monitor compliance of such requirements by health care providers, and to submit a report of its findings and recommendations to  the Governor and General Assembly by December 1, 2026."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb1447"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Presented and ordered printed 25105011D",
+      "date": "2025-01-17",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Commerce and Labor",
+      "date": "2025-01-17",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Passed by indefinitely in Commerce and Labor with letter (15-Y 0-N)",
+      "date": "2025-01-24",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "deferral"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Stella G. Pekarsky",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Stella G. Pekarsky\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Presented and ordered printed 25105011D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB1447/text/SB1447",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-17",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB1447",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:51Z"
+  }
+}

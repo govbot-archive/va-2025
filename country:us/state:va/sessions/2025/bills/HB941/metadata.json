@@ -1,0 +1,133 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB941",
+  "title": "Absentee voting in person; voter satellite offices, etc.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Absentee voting in person; voter satellite offices; establishment on the campus of certain public institutions of highereducation.  Requires, for any general election, at least one votersatellite office to be established  on the campus of any baccalaureatepublic institution of higher education that  has more than 3,000 enrolledstudents. The bill directs the State Council of  Higher Educationfor Virginia to report each year to  the State Board of Electionsthe number of enrolled students, as defined by the  bill, at eachbaccalaureate public institution of higher education and requiresthe State Board to use  this number to determine which institutionsmeet the enrollment threshold for  requiring an on-campus voter satelliteoffice for the general election held the  following year. The governingbody of a county or city where a baccalaureate  public institutionof higher education meeting the enrollment threshold is  located,or the general registrar serving such county or city, shall  collaboratewith the State Council of Higher Education for  Virginia to selecta location for the establishment and operation of a  voter satelliteoffice on such institution's campus. The location selected  shallbe within the student activity center on the institution's campus,unless  such placement creates an undue burden on the operation ofsuch institution, in  which case the location selected shall be centrallylocated on the  institution's campus."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-hb941"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; offered 01/10/24 24103729D",
+      "date": "2024-01-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Privileges and Elections",
+      "date": "2024-01-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Assigned P & E sub: Election Administration",
+      "date": "2024-01-19",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Subcommittee recommends continuing to 2025 (Voice Vote)",
+      "date": "2024-01-22",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Continued to 2025 in Privileges and Elections (Voice Vote)",
+      "date": "2024-01-26",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Left in Privileges and Elections",
+      "date": "2024-11-18",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Shin",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Shin\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB941",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/HB941/text/HB941",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2024-01-22",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/HB941",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:52Z"
+  }
+}

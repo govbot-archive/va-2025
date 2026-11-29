@@ -1,0 +1,120 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1424",
+  "title": "Firearms; valid permit to purchase, penalties.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Firearm purchases; permit to purchase a firearm required; penalties. Requires  any person purchasing a firearm from a firearms dealer to present a  valid permit issued by the Department of State Police that allows the holder to purchase a firearm. The bill  prohibits a firearms dealer from selling, renting, trading, or transferring  from his inventory any firearm to any person until he has  received such permit. The bill sets forth the procedures to apply for the permit and prohibits the permitting of any person who (i) is younger than 21 years of age; (ii) is  prohibited from purchasing, possessing, or transporting  a firearm; (iii) within the two years prior to the date of application, has  been convicted of any offense against a person that  is an act of violence, force, or threat or a  firearm-related offense that is punished as a Class 1 misdemeanor; (iv) is an unlawful user of or addicted to any controlled  substance; (v) within the two years prior to the date of application, has not  completed a firearms safety or training course or class offered to the public by a law-enforcement agency, institution of  higher education, or private or public institution or organization or by a firearms training school utilizing instructors  certified or approved by the Department of Criminal  Justice Services, and with a required  curriculum, detailed in the bill; or (vi) for whom it would not be in the interest of the public  health, safety, or welfare of the Commonwealth as  determined by the Department of State Police for the person to obtain a permit  because the person is found to be lacking in essential character or temperament  necessary to be entrusted with a firearm. The bill  provides that such permit is  valid for five years from the date of issuance. The bill  details reasons for revocation of a permit  and provides that any person who fails to return a  revoked permit to the Superintendent of State Police within  five days' notice of revocation is guilty of  a Class 1 misdemeanor. The bill also states that any  person who willfully and  intentionally makes a materially false  statement on the application form for a permit is guilty of a Class 5 felony."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-hb1424"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Presented and ordered printed 24104525D",
+      "date": "2024-01-18",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Impact statement from VCSC (HB1424)",
+      "date": "2024-01-18",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Public Safety",
+      "date": "2024-01-18",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Continued to 2025 in Public Safety (Voice Vote)",
+      "date": "2024-02-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Left in Public Safety",
+      "date": "2024-11-18",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Patrick A. Hope",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Patrick A. Hope\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB1424",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/HB1424/text/HB1424",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2024-01-22",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/HB1424",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:51Z"
+  }
+}

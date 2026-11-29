@@ -1,0 +1,103 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB1078",
+  "title": "Health insurance; cost-sharing, pharmacy benefits managers, compensation and duties, civil penalty.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Health insurance; cost-sharing; pharmacy  benefits managers; compensation and duties: civil penalty. Amends provisions related to rebates  provided by carriers and health benefit plans to health plan enrollees by defining 'defined  cost-sharing,' 'pharmacy  benefits management services,' and 'price  protection rebates.' The bill requires  that an enrollee's defined cost-sharing for each  prescription drug be calculated at the point of sale based on a price that is  reduced by an amount equal to at least 80 percent of all rebates received or  expected to be received in connection with the dispensing or administration of  the prescription drug.  The bill prohibits a pharmacy benefits manager from deriving  income from pharmacy benefits management services provided to a carrier or  health benefit plan except for income derived from a  pharmacy benefits management fee. The bill requires the amount of any pharmacy  benefits management fees to be set forth in the agreement between the pharmacy  benefits manager and the carrier or health benefit plan and that such fee not be based on the acquisition cost or any other price  metric of a drug; the amount of savings, rebates, or  other fees charged, realized, or collected by or generated based on the  activity of the pharmacy benefits manager; or the amount of premiums,  deductibles, or other cost-sharing or fees charged, realized, or collected by  the pharmacy benefits manager from enrollees or other persons on behalf of an enrollee. The bill requires a pharmacy benefits  manager to annually certify to the State Corporation Commission that it has met  certain requirements. The Commission is directed to impose  a civil penalty not to exceed $1,000 per  claim for a violation of these provisions.  The bill establishes a pharmacy benefits manager duty, which  includes the duties of care, good faith, and fair dealing, owed to any enrollee, provider, or  health benefit plan that receives pharmacy benefits  management services from the pharmacy benefits manager or that furnishes, covers,  receives, or is administered a unit of a prescription drug for which the  pharmacy benefits manager has provided pharmacy benefits management services.  The bill requires the Commission to define by regulation the scope of such duty  and provides for a private cause of action for any person aggrieved by the  breach of such duty."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb1078"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-08-2025 25102280D",
+      "date": "2025-01-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Commerce and Labor",
+      "date": "2025-01-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Failed to report (defeated) in Commerce and Labor (5-Y 10-N)",
+      "date": "2025-01-20",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-failure"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Mark J. Peake",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Mark J. Peake\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-08-2025 25102280D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB1078/text/SB1078",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-07",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB1078",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:52Z"
+  }
+}

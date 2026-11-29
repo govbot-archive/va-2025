@@ -1,0 +1,390 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB2015",
+  "title": "Firearms-related offenses; mandatory minimum sentence; penalty.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Firearms-related offenses; mandatory minimum sentence; penalty. Increases from five to 10 years  for a second or subsequent offense the mandatory minimum  sentence for use or display of a firearm during the commission of  certain felonies."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-hb2015"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-08-2025 25100974D",
+      "date": "2025-01-07",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Public Safety",
+      "date": "2025-01-07",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (HB2015)",
+      "date": "2025-01-15",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Left in Public Safety",
+      "date": "2025-02-05",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Chris Obenshain",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Chris Obenshain\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jonathan \"Jed\" Arnold",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jonathan \\\"Jed\\\" Arnold\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Terry L. Austin",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Terry L. Austin\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jason S. Ballard",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jason S. Ballard\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Amanda E. Batten",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Amanda E. Batten\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Ellen H. Campbell",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ellen H. Campbell\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Mike A. Cherry",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mike A. Cherry\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Will Davis",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Will Davis\"}",
+      "organization_id": null
+    },
+    {
+      "name": "N. Baxter Ennis",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"N. Baxter Ennis\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Hyland F. \"Buddy\" Fowler, Jr.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Hyland F. \\\"Buddy\\\" Fowler, Jr.\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Thomas A. Garrett, Jr.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Thomas A. Garrett, Jr.\"}",
+      "organization_id": null
+    },
+    {
+      "name": "C. Todd Gilbert",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"C. Todd Gilbert\"}",
+      "organization_id": null
+    },
+    {
+      "name": "W. Chad Green",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"W. Chad Green\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Geary Higgins",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Geary Higgins\"}",
+      "organization_id": null
+    },
+    {
+      "name": "M. Keith Hodges",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"M. Keith Hodges\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Hillary Pugh Kent",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Hillary Pugh Kent\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Ian T. Lovejoy",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ian T. Lovejoy\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Joseph P. McNamara",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Joseph P. McNamara\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Paul V. Milde",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Paul V. Milde\"}",
+      "organization_id": null
+    },
+    {
+      "name": "James W. Morefield",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"James W. Morefield\"}",
+      "organization_id": null
+    },
+    {
+      "name": "David Owen",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"David Owen\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Chris S. Runion",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Chris S. Runion\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Phillip A. Scott",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Phillip A. Scott\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Anne Ferrell Tata",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Anne Ferrell Tata\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Wendell S. Walker",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Wendell S. Walker\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Michael J. Webert",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Michael J. Webert\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Bill Wiley",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Bill Wiley\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Wren M. Williams",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Wren M. Williams\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Tony O. Wilt",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Tony O. Wilt\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Scott A. Wyatt",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Scott A. Wyatt\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Eric R. Zehr",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Eric R. Zehr\"}",
+      "organization_id": null
+    },
+    {
+      "name": "J.D. \"Danny\" Diggs",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"J.D. \\\"Danny\\\" Diggs\"}",
+      "organization_id": null
+    },
+    {
+      "name": "William M. Stanley, Jr.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"William M. Stanley, Jr.\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-08-2025 25100974D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/HB2015/text/HB2015",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-07",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: HB2015F160",
+      "links": [
+        {
+          "url": "https://lisdoc.blob.core.windows.net/filesdev/1015394.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    },
+    {
+      "note": "Fiscal Impact Statement: HB2015F122",
+      "links": [
+        {
+          "url": "https://lisdoc.blob.core.windows.net/filesdev/1020531.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/HB2015",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:52Z"
+  }
+}

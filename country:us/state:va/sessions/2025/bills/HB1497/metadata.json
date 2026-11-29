@@ -1,0 +1,120 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1497",
+  "title": "Pharmacy technician profession; Board of Pharmacy to review framework.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Board of Pharmacy; pharmacy technician profession;work  group; report. Requires the Board of Pharmacy to convenea work group of  relevant stakeholders to review and make recommendationsrelated to the  regulatory framework for the pharmacy technician profession,educational  barriers to the pharmacy technician profession, compensationof pharmacy  technicians, and the educational requirements of pharmacytechnicians. The bill  requires the Board to report its findings andrecommendations to the Chairmen  of the House Committee on Healthand Human Services and the Senate Committee on  Education and Healthby November 1, 2024. The bill also requires the Board to  promulgateemergency regulations within 280 days of the work group's completion based on the work group's recommendations."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-hb1497"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Presented and ordered printed 24105325D",
+      "date": "2024-01-19",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Rules",
+      "date": "2024-01-19",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Impact statement from DPB (HB1497)",
+      "date": "2024-01-30",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Continued to 2025 in Rules (Voice Vote)",
+      "date": "2024-02-01",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Left in Rules",
+      "date": "2024-11-18",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Rodney T. Willett",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Rodney T. Willett\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB1497",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/HB1497/text/HB1497",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2024-01-22",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/HB1497",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:50Z"
+  }
+}

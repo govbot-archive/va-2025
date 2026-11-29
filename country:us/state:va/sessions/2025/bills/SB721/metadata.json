@@ -1,0 +1,110 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB721",
+  "title": "Local government actions related to comprehensive plans, etc.; approval process.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Local government actions related to comprehensiveplans,  local planning commissions, subdivision plats and site plans,and zoning  ordinances; approval process. Makes several changesto local government  land use approval processes, including (i)  prohibitinguse of the comprehensive plan as the basis, in whole or in part, for the disapproval of a site plan that is otherwise in conformitywith duly  adopted standards, ordinances, and statutes and (ii)  allowingautomatic approval of certain land use applications rather than  aright to petition the circuit court, as provided  under current law,if a locality does not approve or disapprove the application  withinthe required timeframe. The bill also reduces from  12 months to fourmonths the time within which a locality must initially  act upon certainproposed zoning ordinance amendments and requires a locality  to acton all such proposed amendments to the zoning ordinance or map thatit  has previously disapproved within 45 days after an amended proposalhas been  resubmitted for approval."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb721"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Presented and ordered printed 24103107D",
+      "date": "2024-01-19",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Local Government",
+      "date": "2024-01-19",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Continued to 2025 in Local Government (15-Y 0-N)",
+      "date": "2024-01-29",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Left in Local Government",
+      "date": "2024-11-19",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Mulchi",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Mulchi\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Presented and ordered printed 24103107D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB721/text/SB721",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2024-01-19",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB721",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:52Z"
+  }
+}

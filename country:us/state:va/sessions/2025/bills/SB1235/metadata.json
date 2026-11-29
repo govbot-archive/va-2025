@@ -1,0 +1,144 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB1235",
+  "title": "Fentanyl, heroin, etc.; manufacturing, selling, giving, distributing, etc., penalties.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Manufacturing, selling, giving, distributing, etc., of  fentanyl, heroin, or related controlled substances; penalties. Provides  that a person is guilty of felony homicide, which constitutes second degree  murder and is punishable by confinement of not less than five nor more than 40  years, if the underlying felonious act that resulted in the killing of another  involved the manufacture, sale, gift, or distribution of a Schedule I or II  controlled substance to another and (i) such other person's death results from  his use of the controlled substance and (ii) the controlled substance is the  proximate cause of his death. The bill provides that venue for a prosecution of  this crime shall lie in the locality where the underlying felony occurred,  where the use of the controlled substance occurred, or where death occurred.  The bill also provides that if a person gave or distributed a Schedule I or II  controlled substance only as an accommodation to another individual who is not  an inmate in a community correctional facility, local correctional facility, or  state correctional facility, or in the custody of an employee thereof, and not  with intent to profit thereby from any consideration received or expected nor  to induce the recipient of the controlled substance to use or become addicted  to or dependent upon such controlled substance, he is guilty of a Class 5  felony. The bill also requires the Office of the Chief Medical Examiner to  investigate the cause and manner of a death in any case where the attorney for  the Commonwealth or the investigating law-enforcement agency has probable cause  to believe that the death resulted from such felony homicide.  The bill also adds mandatory minimum fines for manufacturing,  selling, giving, distributing, or possessing with the intent to manufacture,  sell, give, or distribute a mixture or substance containing a detectable amount  of heroin, fentanyl, or carfentanil based on the  weight of such mixtures or substances."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb1235"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-08-2025 25103482D",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Referred to Committee for Courts of Justice",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Impact statement from VCSC (SB1235)",
+      "date": "2025-01-10",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (SB1235)",
+      "date": "2025-01-20",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Incorporated by Courts of Justice (SB746-McDougle) (14-Y 0-N)",
+      "date": "2025-01-27",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Bill DeSteph",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Bill DeSteph\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-08-2025 25103482D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB1235/text/SB1235",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-08",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: SB1235F160",
+      "links": [
+        {
+          "url": "https://lisdoc.blob.core.windows.net/filesdev/1018575.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    },
+    {
+      "note": "Fiscal Impact Statement: SB1235F122",
+      "links": [
+        {
+          "url": "https://lisdoc.blob.core.windows.net/filesdev/1024249.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB1235",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:52Z"
+  }
+}

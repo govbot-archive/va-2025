@@ -1,0 +1,138 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB977",
+  "title": "Standards of Quality; certain calculations, support services.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Public schools; Standards of Quality;  certain calculations; support services. Requires the Department of  Education (the Department) (i) in calculating nonpersonal costs in the  Standards of Quality funding formula, to include the costs associated with  work-related employee travel and leased facilities; (ii) in calculating the  deduction of federal funds in the Standards of Quality funding formula, to  examine actual school division spending on support costs as a percentage of  actual school division spending on all public education costs, with certain  exceptions such as food service; (iii) in calculating the costs in the  Standards of Quality funding formula beginning with fiscal year 2029, to  include all employee benefit costs incurred by a majority of school divisions;  (iv) in calculating the cost of salaries under the Standards of Quality funding  formula, to include facilities staff and transportation staff salaries in the  calculation of any cost of competing adjustment to salaries for instructional  and support positions; and (v) in estimating the cost of any compensation  supplement for instruction and support positions under the Standards of Quality  funding formula, to include and estimate the cost of such a compensation supplement  for facilities staff. The bill also prohibits the Department from applying any  cap on inflation rate adjustments to non-personal cost categories during the  biennial process of re-benchmarking the aid to the public education budget. The bill (a) requires a  per-pupil Standards of Quality funding add-on to be provided for each special  education student; (b) requires support services positions to be funded based  on a calculation of prevailing costs and prohibits such positions from being  subject to any method of funding calculation that caps the number of funded  support services positions based on a ratio of such  positions to students enrolled in the school division, with the exception of  certain support services positions enumerated in the bill; and (c) establishes  the At-Risk Program for the purpose of supporting programs and services for  students who are educationally at-risk, including programs and services of  prevention, intervention, or remediation."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb977"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-08-2025 25104477D",
+      "date": "2025-01-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Education and Health",
+      "date": "2025-01-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Reported from Education and Health and rereferred to Finance and Appropriations (11-Y 3-N)",
+      "date": "2025-01-16",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Rereferred to Finance and Appropriations",
+      "date": "2025-01-16",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Left in Finance and Appropriations",
+      "date": "2025-02-05",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Hashmi",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Hashmi\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-08-2025 25104477D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB977/text/SB977",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-07",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: SB977F122",
+      "links": [
+        {
+          "url": "https://lisdoc.blob.core.windows.net/filesdev/1021510.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB977",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:51Z"
+  }
+}

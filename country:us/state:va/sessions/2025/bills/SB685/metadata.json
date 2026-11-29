@@ -1,0 +1,110 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB685",
+  "title": "Minimum wage and overtime pay; warehouse distribution center employees and employers, civil action.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Minimum wage and overtime pay; warehouse distribution center employees and employers; civil action; civil penalty. Providesthat  (i) an employer that violates requirements in existing law relatingto the  minimum wage, payment of wages and salaries, or overtime payor (ii) a  warehouse employer, as defined in the bill, that violatesthe bill's provisions  shall be liable to an impacted employee forcertain remedies, damages, and  other relief as specified in the bill.The bill requires a warehouse employer  to provide each warehouseemployee, as defined in the bill, a written  description of each performancestandard to which such employee is subject and  of any potential adverseemployment action that may result from such employee's  failure tomeet such performance standard. The bill prohibits a warehouse  employerfrom taking adverse action against a warehouse employee for such employee's use of a bathroom facility. The bill provides that a warehouse employer that violates the bill's provisions relating to warehouseemployers is subject to a civil penalty not to exceed $5,000 for each violation."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb685"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Presented and ordered printed 24105407D",
+      "date": "2024-01-18",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Commerce and Labor",
+      "date": "2024-01-18",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Continued to 2025 in Commerce and Labor (15-Y 0-N)",
+      "date": "2024-02-05",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Left in Commerce and Labor",
+      "date": "2024-11-18",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Carroll Foy",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Carroll Foy\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Presented and ordered printed 24105407D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB685/text/SB685",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2024-01-18",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB685",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:49Z"
+  }
+}

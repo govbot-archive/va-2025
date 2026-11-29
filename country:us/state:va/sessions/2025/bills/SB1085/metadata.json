@@ -1,0 +1,123 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB1085",
+  "title": "Income tax, state; creates alternative schooling and public school tax credits.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Income tax; alternative schooling and public school tax credits. Creates  an alternative schooling tax credit as a refundable income tax credit for  taxable years 2025 through 2029, for up to $5,000 in qualifying expenses,  defined in the bill, incurred by the parent or legal guardian of an eligible  student in home education or attending a private school. If the taxpayer's  family Virginia adjusted gross income does not exceed 300 percent of federal poverty guidelines, the  taxpayer may claim an additional $2,500 refundable tax credit.   The bill also creates a public school tax  credit as a refundable individual tax credit for taxable years 2025 through  2029, for up to $1,500 in qualifying expenses, defined in the bill, incurred by  the parent or legal guardian of a student in public school. If the taxpayer's  family Virginia adjusted gross income does not exceed 300 percent of federal  poverty guidelines, the taxpayer may claim an additional $2,500 refundable tax  credit. The bill allows the taxpayer one credit per eligible student per year  and requires the taxpayer to submit purchase receipts to verify qualifying  expenses for each credit.    The aggregate amount of credits allowable  for each credit is limited to $25 million per taxable year and will be  allocated by the Department of Taxation on a first-come, first-served basis. In  the event that the aggregate amount of credits claimed in a single taxable year  is greater than ninety percent of such amount, then such aggregate credit cap  amount shall be increased in the immediately succeeding taxable year by 10  percent."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb1085"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-08-2025 25103372D",
+      "date": "2025-01-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Finance and Appropriations",
+      "date": "2025-01-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Impact statement from TAX (SB1085)",
+      "date": "2025-01-18",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Stricken at request of Patron in Finance and Appropriations (14-Y 0-N)",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Christie New Craig",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Christie New Craig\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-08-2025 25103372D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB1085/text/SB1085",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-07",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: SB1085F161",
+      "links": [
+        {
+          "url": "https://lisdoc.blob.core.windows.net/filesdev/1023232.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB1085",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:52Z"
+  }
+}

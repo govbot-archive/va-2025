@@ -1,0 +1,101 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB1087",
+  "title": "Vegetative growth on certain property;",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Maintenance of vegetative growth on certain property.  Authorizes a locality to require an owner of property that (i) was formerly  used as a golf course but where such use has been discontinued and (ii) abuts  an area zoned for residential purposes to cut or maintain the vegetative growth  in a manner that (a) is consistent with the character of the former golf course  property and compatible with the surrounding residential area and (b) prevents  such property from becoming a detriment to the health, safety, or welfare of  the residents of the abutting residential area. The bill allows the locality to  have its agents or employees cut or maintain the vegetative growth on such property, as the locality deems necessary, at the  owner's expense after providing reasonable notice to the owner of record of such property. The costs  for cutting or maintaining the vegetative growth on such property may be  collected by the locality as taxes are collected. states  that the provisions of the bill are declarative of existing law."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb1087"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-08-2025 25102902D",
+      "date": "2025-01-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Local Government",
+      "date": "2025-01-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Stricken at request of Patron in Local Government (14-Y 0-N)",
+      "date": "2025-01-20",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Christie New Craig",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Christie New Craig\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-08-2025 25102902D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB1087/text/SB1087",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-07",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB1087",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:50Z"
+  }
+}

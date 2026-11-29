@@ -1,0 +1,122 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB1455",
+  "title": "Online marketplace; establishes requirements for high-volume third-party sellers.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Online marketplace; high-volume  third-party sellers. Establishes requirements for high-volume third-party  sellers, defined in the bill as participants in an online marketplace that have  entered into at least 200 discrete sales or transactions for 12 continuous  months during the past 24 months resulting in accumulation of an aggregate  total of $5,000 or more in gross revenues. The bill requires an online  marketplace to (i) require high-volume third-party sellers to provide  identifying and contact information to the online marketplace; (ii) verify the  information provided by a high-volume third-party seller within 10 days of  receipt; and (iii) require that high-volume third-party sellers make certain  conspicuous disclosures to consumers on their product listing pages, with  certain limited exceptions. The bill provides that the Attorney General has the  exclusive authority to enforce its provisions and authorizes the Attorney  General to seek an injunction to restrain any violations of the bill and seek civil penalties of up to $10,000 for each violation.  The bill also makes it a prohibited practice under the  Virginia Consumer Protection Act for any supplier in connection with a consumer  transaction to sell, offer for sale, or facilitate the sale, including through  an online marketplace platform or other online website or through the  supplier's warehouse or distribution center, of stolen goods."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb1455"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Presented and ordered printed 25104659D",
+      "date": "2025-01-17",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on General Laws and Technology",
+      "date": "2025-01-17",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (SB1455)",
+      "date": "2025-01-23",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Stricken at request of Patron in General Laws and Technology (15-Y 0-N)",
+      "date": "2025-01-29",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Richard H. Stuart",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Richard H. Stuart\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Presented and ordered printed 25104659D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB1455/text/SB1455",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-17",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: SB1455F122",
+      "links": [
+        {
+          "url": "https://lisdoc.blob.core.windows.net/filesdev/1027980.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB1455",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:51Z"
+  }
+}

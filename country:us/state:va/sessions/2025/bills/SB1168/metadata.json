@@ -1,0 +1,115 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB1168",
+  "title": "Health insurance; coverage for acupuncture treatments.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Practice of acupuncture; definition; health insurance;  coverage for acupuncture treatments. Amends the definition of the  'practice of acupuncture' as it relates to the  practice of medicine and other healing arts to specify that it means the  stimulation of selected points on the body to prevent or modify the perception  of pain or to normalize physiological functions for the treatment of certain  ailments or conditions of the body and includes acupuncture needle insertion,  dry needling, electroacupuncture, cupping, gua sha, and moxibustion. Under current law, the 'practice  of acupuncture' means the stimulation of certain points on or near the  surface of the body by the insertion of needles to prevent or modify the  perception of pain or to normalize physiological functions for the treatment of  certain ailments or conditions of the body and includes the  techniques of electroacupuncture, cupping, and moxibustion. The bill  requires health insurers, corporations providing health care coverage  subscription contracts, and health maintenance organizations to provide  coverage for acupuncture treatments. The bill applies to policies, contracts,  and plans delivered, issued for delivery, or renewed on or after January 1,  2027."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb1168"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-08-2025 25104219D",
+      "date": "2025-01-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Commerce and Labor",
+      "date": "2025-01-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Passed by indefinitely in Commerce and Labor with letter (15-Y 0-N)",
+      "date": "2025-01-20",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "deferral"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Saddam Azlan Salim",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Saddam Azlan Salim\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-08-2025 25104219D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB1168/text/SB1168",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-07",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Amendment: SB1168ASC1",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB1168/text/SB1168ASC1",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB1168",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:50Z"
+  }
+}

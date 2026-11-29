@@ -1,0 +1,150 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1344",
+  "title": "Employee protection; prohibited retaliation, prohibited nondisclosure & nondisparagement provisions.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Employee protection; prohibited retaliation; prohibited nondisclosure and nondisparagement provisions; civil action. Prohibits the inclusion of a provision in any employment contract that has the purpose or effect of concealing illegal activity or activity an employee believes to be unlawful, including unlawful sexual harassment, discrimination, wage theft, and protected whistleblowing, as those terms are described in existing law. Under the bill's provisions, no employer shall discharge or otherwise retaliate against an employee, prospective employee, or independent contractor for disclosing or discussing conduct that such employee reasonably believes to be discrimination, including harassment, retaliation, a wage or hour violation, sexual assault, fraud against taxpayers, shareholders, the government, consumers, or other employees, or other conduct that is against a clear mandate of public policy. An employer that violates the provisions of the bill shall be liable for the greater of actual damages or statutory damages of $10,000, as well as reasonable attorney fees and costs. The bill also requires employers to include in any settlement agreement or employment agreement with an employee a disclaimer that such agreement does not prohibit an employee from disclosing conduct as protected under the bill. The provisions of the bill apply to contracts entered into, renewed, modified, or amended on or after July 1, 2024."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-hb1344"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Presented and ordered printed 24105208D",
+      "date": "2024-01-12",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Labor and Commerce",
+      "date": "2024-01-12",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Assigned L & C sub: Subcommittee #2",
+      "date": "2024-01-23",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Impact statement from DPB (HB1344)",
+      "date": "2024-01-26",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Subcommittee recommends continuing to 2025 (Voice Vote)",
+      "date": "2024-02-08",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Continued to 2025 in Labor and Commerce (Voice Vote)",
+      "date": "2024-02-08",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Left in Labor and Commerce",
+      "date": "2024-11-18",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Delores L. McQuinn",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Delores L. McQuinn\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Barbara A. Favola",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Barbara A. Favola\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB1344",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/HB1344/text/HB1344",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2024-01-19",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/HB1344",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:52Z"
+  }
+}

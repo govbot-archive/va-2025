@@ -1,0 +1,122 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB717",
+  "title": "Higher educational institutions, public; duties of governing boards, acceptance & use of donations.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Public institutions of higher education; dutiesof  governing boards; acceptance and use of donations. Providesthat the  governing board of each public institution of higher educationmay receive,  take, hold, and enjoy any donation or gift made to suchinstitution or  governing board and may use and administer any suchdonation or gift for the  uses and purposes designated by the donoror, if no such specific designation  is made, for the general purposesof the institution. The bill provides that in  the event that a donorspecifically designates any particular use or purpose  for a donationor gift, each governing board is  required to appropriate such donationor gift and any resulting interest,  income, and profits only to suchspecifically designated use or purpose, provided, however, that ifsuch specifically designated  use or purpose fails by any means suchthat the specifically designated use or  purpose is permanently frustrated,the whole donation or gift, including  unexpended principal and interest,will revert to and be vested in the donor or  his legal representatives."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb717"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Presented and ordered printed 24103429D",
+      "date": "2024-01-19",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Education and Health",
+      "date": "2024-01-19",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Assigned Education and Health Sub: Higher Education",
+      "date": "2024-01-26",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Continued to 2025 in Education and Health (15-Y 0-N)",
+      "date": "2024-02-01",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Left in Education and Health",
+      "date": "2024-11-19",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "McDougle",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"McDougle\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Presented and ordered printed 24103429D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB717/text/SB717",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2024-01-19",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB717",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:50Z"
+  }
+}

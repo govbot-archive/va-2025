@@ -1,0 +1,153 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB658",
+  "title": "Elections; allows for any local or constitutional office to be conducted by ranked choice voting.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Elections; conduct of election; ranked choice voting; locally elected offices; report. Allows elections for any local or constitutional office to be conducted by ranked choice voting. Under current law, only elections of members of a county board of supervisors or a city council are allowed to be conducted by ranked choice voting. The bill also clarifies requirements for conducting elections using ranked choice voting and requires results for elections conducted by ranked choice voting to be reported along with other results reported on election night, except that such results must clearly be identified as preliminary and based on the first rankings in a ranked choice voting election. The bill provides that final tabulation for an election for a local or constitutional office that is not shared by more than one county or city is required to be conducted on the same day as other results are canvassed by the local electoral board and that final tabulation for and election for a local or constitutional office that is shared by more than one county or city is required to be conducted at a centralized facility under the supervision of the Department of Elections. The bill specifies that ranking data is required to be made publicly available by the Department and requires the State Board of Elections to provide standards and to approve vote tabulating software for use with existing voting systems in elections conducted by ranked choice voting. The bill also limits a risk-limiting audit of an election conducted using ranked choice voting to the first choice rankings reported on voting systems. Finally, the bill directs the Department to review the testing and approval framework for voting equipment in the Commonwealth and submit a report of such review no later than the first day of the 2025 Regular Session of the General Assembly."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-hb658"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; offered 01/10/24 24104652D",
+      "date": "2024-01-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Privileges and Elections",
+      "date": "2024-01-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Assigned P & E sub: Election Administration",
+      "date": "2024-01-19",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Impact statement from DPB (HB658)",
+      "date": "2024-01-22",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "House subcommittee amendments and substitutes offered",
+      "date": "2024-01-22",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Subcommittee recommends continuing to 2025 (Voice Vote)",
+      "date": "2024-01-22",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Continued to 2025 in Privileges and Elections (Voice Vote)",
+      "date": "2024-01-26",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Left in Privileges and Elections",
+      "date": "2024-11-18",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Cole",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Cole\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB658",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/HB658/text/HB658",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2024-01-15",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/HB658",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:50Z"
+  }
+}

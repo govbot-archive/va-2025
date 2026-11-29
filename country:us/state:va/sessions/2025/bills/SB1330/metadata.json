@@ -1,0 +1,125 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB1330",
+  "title": "Short-term rentals; registration, civil penalty, effective date.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Short-term rentals; registration; civil  penalty. Directs the Department of Taxation to establish a registry of  short-term rental properties and requires accommodations providers and  accommodations intermediaries to register with the Department. Under the bill,  an accommodations provider shall provide to the Department its name and the  address of each property it offers for short-term rental. The bill states that  the Department shall issue each such accommodations provider a unique numerical  identifier for each such property. Furthermore, an accommodations intermediary  shall provide the Department with its name and the contact information for the  individual responsible for liaising with state and local officials regarding  noncompliant short-term rental listings. The bill states that as a condition of  listing a short-term rental on its platform, an accommodations intermediary  shall require each accommodations provider to provide such provider's name and  the unique numerical identifier and specific address for each short-term rental offered. Under the bill, such  information, as well as information regarding receipts and taxes paid, shall be  provided to the Department by the accommodations intermediary on a quarterly  basis, unless the accommodations intermediary submits monthly reports  containing the property addresses and gross receipts for all accommodations  facilitated by such intermediary in a locality during such  quarter.  The bill states that the Department shall provide the  commissioner of the revenue for each locality with access to the registry and  information contained therein. The commissioner of the revenue shall notify an  accommodations intermediary of any short-term rental on its platform that is  not lawfully authorized to be offered on its platform, and the accommodations  intermediary shall remove any such listing from its platform. Under the bill,  any accommodations intermediary that does not remove  such a listing from its platform shall be subject to a civil penalty of $1,000  to be paid into the Virginia Housing Trust Fund.  The bill has a delayed effective date of July 1, 2026."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb1330"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-13-2025 25103804D",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on General Laws and Technology",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Impact statement from TAX (SB1330)",
+      "date": "2025-01-22",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Passed by indefinitely in General Laws and Technology (11-Y 3-N)",
+      "date": "2025-01-24",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "deferral"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "David W. Marsden",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"David W. Marsden\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-13-2025 25103804D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB1330/text/SB1330",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-13",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: SB1330F161",
+      "links": [
+        {
+          "url": "https://lisdoc.blob.core.windows.net/filesdev/1025668.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB1330",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:51Z"
+  }
+}

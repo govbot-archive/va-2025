@@ -1,0 +1,125 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB1109",
+  "title": "Firearm purchases; permit to purchase a firearm required, penalties.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Firearm purchases; permit to purchase a firearm required; penalties. Requires  any person purchasing a firearm from a firearms dealer to present a  valid permit issued by the Department of State Police that allows the holder to purchase a firearm. The bill  prohibits a firearms dealer from selling, renting, trading, or transferring  from his inventory any firearm to any person until he has  received such permit. The bill sets forth the procedures to apply for the permit and prohibits the permitting of any person (i) who is  younger than 21 years of age; (ii) who is prohibited from  purchasing, possessing, or transporting a firearm;  (iii) who, within the two years prior to the date of  application, has been convicted of any offense  against a person that is an act of violence, force, or threat or a firearm-related offense that is punished as a Class 1  misdemeanor; (iv) who is  an unlawful user of or addicted to any controlled substance; (v) who, within the two years prior to the date of  application, has not completed a firearms safety or training course or class  offered to the public by a law-enforcement agency,  institution of higher education, or private or public institution or  organization or by a firearms training school  utilizing instructors certified or approved by the  Department of Criminal Justice Services, and with a required curriculum, detailed in the  bill; or (vi) for whom it would not be in  the interest of the public health, safety, or welfare of the Commonwealth as determined by the Department of State Police to obtain a  permit because the person is found to be lacking in essential character  or temperament necessary to be entrusted with a firearm.  The bill provides that such permit is valid for five years from the date of issuance. The  bill details reasons for revocation of a permit and provides that any  person who fails to return a revoked permit to the Superintendent of State  Police within five days' notice of revocation is guilty of a Class 1 misdemeanor. The bill also states that any person who willfully and intentionally makes  a materially false statement on the application form for a permit is guilty of a Class 5  felony."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb1109"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-08-2025 25101738D",
+      "date": "2025-01-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Referred to Committee for Courts of Justice",
+      "date": "2025-01-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Impact statement from VCSC (SB1109)",
+      "date": "2025-01-10",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Passed by indefinitely in Courts of Justice with letter (15-Y 0-N)",
+      "date": "2025-01-17",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "deferral"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Jennifer D. Carroll Foy",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jennifer D. Carroll Foy\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-08-2025 25101738D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB1109/text/SB1109",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-07",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: SB1109F160",
+      "links": [
+        {
+          "url": "https://lisdoc.blob.core.windows.net/filesdev/1018100.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB1109",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:49Z"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB803",
+  "title": "Workers' compensation; injuries caused by repetitive and sustained physical stressors.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Workers' compensation; injuries caused by repetitive and  sustained physical stressors. Provides that, for the purposes of the  Virginia Workers' Compensation Act, 'occupational disease' includes  injuries or diseases from conditions resulting from repetitive and sustained  physical stressors, including repetitive and sustained motions, exertions,  posture stresses, contact stresses, vibrations, or noises. The bill provides  that such injuries or diseases are covered under the Act and that such coverage  does not require that such repetitive or sustained physical stress occurred  over a particular time period, provided that (i) the time period over which  such physical stress occurred can be reasonably identified  and documented and (ii) exposure to such repetitive and sustained  physical stressors in the course of employment is the primary cause, as defined  in the bill, of the injury or disease. The bill's provisions apply only to injuries  or diseases arising on or after July 1, 2026."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb803"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-08-2025 25102432D",
+      "date": "2024-12-29",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Commerce and Labor",
+      "date": "2024-12-29",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Incorporated by Commerce and Labor (SB788-Head) (14-Y 0-N)",
+      "date": "2025-01-20",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "McDougle",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"McDougle\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-08-2025 25102432D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB803/text/SB803",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2024-12-29",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB803",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:52Z"
+  }
+}

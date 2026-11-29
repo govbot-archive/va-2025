@@ -1,0 +1,133 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB369",
+  "title": "Sexual misconduct policies; SCHEV to convene task force on combating violence, civil penalty.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Institutions of higher education; sexual misconduct policies; civil penalty. Requires the State Council of Higher Education for Virginia to appoint and convene a task force on combating sexual violence for the purpose of developing a base sexual misconduct campus climate survey to be distributed to institutions of higher education no less than annually. The bill defines 'institution of higher education' as any public institution of higher education or any private institution of higher education. The bill permits each institution of higher education to append campus-specific questions to the base survey and, within 120 days after completion of the survey, requires each institution to submit a summary of the results to the Director of the Council and post a summary of the results on the institution's website in an easily accessible manner. The bill also requires survey data to be posted on the Council's website.The bill directs each institution of higher education to establish a written memorandum of understanding with a sexual assault crisis center, domestic violence center, or other victim support service in order to provide sexual assault victims with immediate access to a confidential, independent advocate who can provide a trauma-informed response that includes an explanation of options for moving forward. Currently, only Richard Bland College and each baccalaureate public institution of higher education and nonprofit private institution of higher education are required to enter into such agreements. The bill requires each institution of higher education to include in its campus security policy the designation of at least one confidential resource advisor whose role shall be to serve as a confidential resource for students and employees to discuss alleged acts of sexual misconduct and receive information on resources available to such students or employees. The bill creates a statutory privilege between the confidential resource advisor and a student or employee who is sharing information with such confidential resource advisor. The bill sets out required awareness programming and training for students and employees to be conducted each year by each institution of higher education. The bill also requires each institution of higher education to adopt a policy on sexual misconduct that includes information set out in the bill and provides information that the institution shall provide to parties involved in an alleged incident of sexual misconduct.The bill sets forth data reporting requirements of sexual misconduct incidences and investigations that each institution of higher education shall prepare annually. After reasonable notice and opportunity for a hearing, upon determination that an institution of higher education has violated or failed to carry out any provision or any rule adopted under the bill, the Director of the Council may impose a civil penalty upon such institution for each violation not to exceed $150,000, which shall be adjusted for inflation annually, or one percent of an institution's annual operating budget, whichever is lower."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-hb369"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; offered 01/10/24 24101931D",
+      "date": "2024-01-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Rules",
+      "date": "2024-01-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Assigned Rules sub: Studies Subcommittee",
+      "date": "2024-01-25",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Subcommittee recommends continuing to 2025 (Voice Vote)",
+      "date": "2024-01-29",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Continued to 2025 in Rules (Voice Vote)",
+      "date": "2024-02-01",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    },
+    {
+      "description": "Left in Rules",
+      "date": "2024-11-18",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:49Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Martinez",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Martinez\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB369",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/HB369/text/HB369",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2024-01-15",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/HB369",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:49Z"
+  }
+}

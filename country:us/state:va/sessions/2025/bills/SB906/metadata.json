@@ -1,0 +1,103 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB906",
+  "title": "Campaign advertisements; independent expenditures, electioneering communications.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Campaign advertisements; independent expenditures;  electioneering communications; disclaimer requirements. Broadens the scope  of disclaimer requirements for campaign advertisements to include electioneering  communications, as defined in the bill, and messages advocating for the passage  or defeat of a referendum. The bill also requires an advertisement that is an  independent expenditure to contain a disclaimer providing the names of the  advertisement sponsor's three largest contributors. The bill also requires  independent expenditure reports to be filed electronically. Current law allows  such reports to be filed either electronically or in writing. The bill  increases the reporting and disclosure thresholds for independent expenditures  from $1,000 or more for a statewide election or $200 or more for any other  election to $5,000 or more for a statewide election  or $1,000 or more for any other election and exempts the sponsor of an  independent expenditure from disclosing its top three contributors if its  independent expenditures aggregate to less than $20,000 in an election cycle.  Finally, the bill includes in the definition of 'political  action committee' any organization holding  tax-exempt status that expressly advocates for or against candidates, solicits  donations for such purpose, and makes contributions or independent expenditures  in excess of $20,000 for such purpose."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb906"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-08-2025 25101911D",
+      "date": "2025-01-05",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Privileges and Elections",
+      "date": "2025-01-05",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Passed by indefinitely in Privileges and Elections (10-Y 5-N)",
+      "date": "2025-01-28",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "deferral"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Stanley",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Stanley\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-08-2025 25101911D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB906/text/SB906",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-05",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB906",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:52Z"
+  }
+}

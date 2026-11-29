@@ -1,0 +1,115 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB1074",
+  "title": "Youth Health Protection Act; established, civil penalty.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Youth Health Protection Act established; civil penalty. Creates the Youth Health Protection Act, which makes it unlawful for any individual to provide  gender transition procedures, defined in the bill,  for minors and prohibits the use of public funds for gender transition  procedures. The bill allows parents, guardians, or  custodians to withhold consent for any treatment, activity, or mental health  care services that are designed or intended to form their child's conceptions  of sex and gender or to treat gender dysphoria or gender nonconformity. The bill prohibits government agents, other than law-enforcement personnel, from encouraging or coercing a  minor to withhold information from the minor's parent. The  bill establishes a duty for a government agent with knowledge that a  minor has exhibited symptoms of gender dysphoria or  gender nonconformity or otherwise demonstrates a desire to be treated in a  manner incongruent with the minor's sex to immediately notify each of the  minor's parents, guardians, or custodians in writing, with descriptions of  relevant circumstances. The bill prohibits  discrimination against persons (i) providing  information regarding violations of the Act to their employer or specified  public entities or (ii) who make disclosures under  the Act of information that evinces any violation of  law, rule, or regulation; any violation of any standard of care or other  ethical guidelines for the provision of health care service; or gross  mismanagement, a gross waste of funds, an abuse of authority, or a substantial  and specific danger to public health or safety. The bill  establishes a civil action for any violation of the Act by a clinic, health care system, medical professional, or  other responsible person with a two-year statute of  limitations. The bill prohibits political  subdivisions of the Commonwealth from enacting, adopting, maintaining, or  enforcing any measure that interferes with the professional conduct and judgment of a mental health care professional or  counselor undertaken within the course of treatment and communication with  clients, patients, other persons, or the public. The bill  provides for enforcement by the Attorney General or a mental health care  professional or counselor through an action for  injunctive relief and allows a mental health care  professional to recover reasonable attorney fees and  reasonable costs incurred in obtaining an injunction. The  bill waives sovereign immunity to suit and immunity from liability under  this statute."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb1074"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-08-2025 25102279D",
+      "date": "2025-01-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Education and Health",
+      "date": "2025-01-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Assigned Education sub: Health",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Passed by indefinitely in Education and Health (9-Y 6-N)",
+      "date": "2025-01-23",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "deferral"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Mark J. Peake",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Mark J. Peake\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-08-2025 25102279D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB1074/text/SB1074",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-07",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB1074",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:52Z"
+  }
+}

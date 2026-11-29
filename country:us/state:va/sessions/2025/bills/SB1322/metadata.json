@@ -1,0 +1,144 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB1322",
+  "title": "Virginia Gaming Commerce Regulation Act; established, penalties distribution of funds, report.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Virginia Gaming Commerce Regulation Act established;  penalties. Establishes the Virginia Gaming Commerce Regulation Act for the  purpose of providing a regulatory and registration scheme for electronic gaming  devices in the Commonwealth. The bill authorizes and specifies the registration  requirements for the distribution, operation, hosting, and play of electronic  gaming devices, as defined in the bill. The bill imposes a $1,200 monthly tax  on each electronic gaming device from each distributor, as defined in the bill,  and provides for the use of such tax proceeds after deposit in the Virginia  Gaming Commerce Regulation Fund, established in the bill for distribution as  follows: (i) 70 percent to the Elementary and  Secondary Education Fund, also established in the  bill, but only to supplement and not supplant existing funding for public  primary and secondary education; (ii) 15 percent to the host locality  contingent upon 33 percent of such amount being used for local law enforcement;  (iii) five percent for the Virginia Military Survivors and Dependents Education  Program and Fund; (iv) three percent to the I-81 Corridor Improvement Fund, (v)  three percent to the Gaming Regulatory Fund for administration and oversight  costs; (vi) 2.5 percent to the State Police for the Office of Gaming  Enforcement; and (vii) 1.5 percent to the Problem Gambling Treatment and  Support Fund.  The bill directs the Virginia Lottery Board to promulgate  regulations no later than June 30, 2026, to implement the provisions of the  bill and authorizes the Virginia Alcoholic Beverage Control Authority to grant  a provisional registration, until the Virginia Lottery Board regulations are  promulgated, to any entity that meets the respective criteria."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb1322"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-08-2025 25102050D",
+      "date": "2025-01-10",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Finance and Appropriations",
+      "date": "2025-01-10",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Impact statement from VCSC (SB1322)",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (SB1322)",
+      "date": "2025-01-24",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Left in Finance and Appropriations",
+      "date": "2025-02-05",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Bill DeSteph",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Bill DeSteph\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-08-2025 25102050D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB1322/text/SB1322",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-10",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: SB1322F160",
+      "links": [
+        {
+          "url": "https://lisdoc.blob.core.windows.net/filesdev/1019319.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    },
+    {
+      "note": "Fiscal Impact Statement: SB1322F122",
+      "links": [
+        {
+          "url": "https://lisdoc.blob.core.windows.net/filesdev/1029062.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB1322",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:52Z"
+  }
+}

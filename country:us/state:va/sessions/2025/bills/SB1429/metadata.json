@@ -1,0 +1,124 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB1429",
+  "title": "War veterans; protection for memorials.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Protection of memorials for war veterans. Provides that  it is unlawful for localities or individuals to  disturb or interfere with certain monuments, markers, and memorials for war  veterans or to prevent citizens from taking proper measures and exercising proper  means for the protection, preservation, and care of  the monuments, markers, or memorials. The bill describes 'disturb or  interfere with' to include removing, damaging,  or defacing monuments, markers, or memorials or, in  the case of the Civil War, placing Union markings or monuments on previously designated Confederate memorials or placing Confederate markings or  monuments on previously designated Union memorials. The bill also  deletes current provisions that allow localities to remove, relocate, contextualize,  or cover such monuments or memorials. The bill changes an existing advisory  referendum provision by limiting its applicability to those monuments, markers,  and memorials that were erected at least 40 years ago and by requiring a  two-thirds majority vote, both by voters and by the governing body, before any  monument can be removed, relocated, or covered. The  bill also establishes a process whereby any person with an interest can  initiate an action against a person or locality that damages or defaces a  publicly owned monument if a locality or its officers have  failed to take such action within 60 days of the damage or defacement."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb1429"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Presented and ordered printed 25104252D",
+      "date": "2025-01-17",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Local Government",
+      "date": "2025-01-17",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Passed by indefinitely in Local Government (9-Y 6-N)",
+      "date": "2025-01-27",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "deferral"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Impact statement from VCSC (SB1429)",
+      "date": "2025-01-28",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Glen H. Sturtevant, Jr.",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Glen H. Sturtevant, Jr.\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Presented and ordered printed 25104252D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB1429/text/SB1429",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-17",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: SB1429F160",
+      "links": [
+        {
+          "url": "https://lisdoc.blob.core.windows.net/filesdev/1031551.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB1429",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:51Z"
+  }
+}

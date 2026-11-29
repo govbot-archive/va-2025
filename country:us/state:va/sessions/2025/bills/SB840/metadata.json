@@ -1,0 +1,101 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB840",
+  "title": "Child labor; child engaged in the work of content creation, trust account.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Child labor; child engaged in the work of content creation;  trust account. Specifies certain criteria for a child to be considered  engaged in the work of content creation and prohibits a child who is under 14 years  of age from engaging in the work of content creation. A  child 14 years of age or older who is considered a child engaged in the work of  content creation shall be compensated by the content  creator, defined in the bill, whose video content  includes such child's likeness, name, or photograph. The bill requires the  content creator to set aside gross earnings on the video content including the  likeness, name, or photograph of the child in a trust account to be preserved  for the benefit of the child upon attaining 18 years of age or being declared emancipated. The bill also requires the  content creator to maintain certain records specified in the bill and retain  them until the child reaches 21 years of age. The bill allows the child, or his  parent or guardian on behalf of such child, to commence a civil action to  enforce the provisions of law related to the trust account.  Finally, the bill gives the Attorney General the authority to enforce  the provisions of the bill by issuing a civil investigative demand and causing  an action to be brought in the appropriate circuit court to  enjoin any violations."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb840"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-08-2025 25101961D",
+      "date": "2025-01-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Commerce and Labor",
+      "date": "2025-01-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Incorporated by Commerce and Labor (SB998-Williams Graves) (15-Y 0-N)",
+      "date": "2025-01-20",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "VanValkenburg",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"VanValkenburg\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-08-2025 25101961D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB840/text/SB840",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-02",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB840",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:50Z"
+  }
+}

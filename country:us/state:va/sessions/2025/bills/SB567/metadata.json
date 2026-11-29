@@ -1,0 +1,121 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB567",
+  "title": "Siting of energy facilities; approval by the State Corporation Commission.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Siting of energy facilities; approval by theState  Corporation Commission. Establishes a procedure under whichan electric  utility or independent power provider (applicant) is able to obtain approval for a certificate from the State CorporationCommission  for the siting of an energy facility rather than fromthe governing body of a  locality. Under the bill, applicants areauthorized to submit an application to  the Commission if (i) thelocality fails to timely approve or deny an  application; (ii) theapplication complies with  certain requirements for Commission approval,but a  host locality denies the application; or (iii) the  localityamends its zoning ordinance after it has notified the applicant that its requirements are compatible with the requirements for Commissionapproval,  and the amendment imposes additional requirements thatare more restrictive.  The bill provides that an applicant who isissued a certificate by the  Commission for an energy facility isexempt from obtaining approvals or permits, including any land useapprovals or permits under the  regulations and ordinances of thelocality.  The bill applies to anysolar energy facility with a capacity  of 50 megawatts or more, anywind energy facility with a capacity of 100  megawatts or more, andany energy storage facility with a nameplate capacity of  50 megawattsor more and an energy discharge capability of 200 megawatt hours or more."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb567"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; offered 01/10/24 24104898D",
+      "date": "2024-01-10",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Commerce and Labor",
+      "date": "2024-01-10",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Impact statement from SCC (SB567)",
+      "date": "2024-02-05",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Continued to 2025 in Commerce and Labor (15-Y 0-N)",
+      "date": "2024-02-09",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Left in Commerce and Labor",
+      "date": "2024-11-18",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Deeds",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Deeds\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB567",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB567/text/SB567",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2024-01-11",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB567",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:51Z"
+  }
+}

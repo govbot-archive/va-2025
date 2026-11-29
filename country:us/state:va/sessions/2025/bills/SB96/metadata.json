@@ -1,0 +1,123 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB96",
+  "title": "Parental Behavior Technician Registration and Participation Pilot Program; established.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Special education; Parental Behavior Technician Registration and Participation Pilot Program; established. Establishes the Parental Behavior Technician Registration and Participation Pilot Program (the Pilot Program), to be developed and administered by the Board of Education in collaboration with the Department of Health and the Advisory Board on Behavioral Analysis, for the purpose of assisting parents of students with autism spectrum disorder (ASD) with becoming a registered behavior technician (RBT) in order to provide assistance to their children both in the classroom as a volunteer under the supervision of a licensed behavior analyst or other qualified Applied Behavior Analysis (ABA) individual and outside the classroom in the home environment. The bill provides that the Pilot Program shall assist any eligible parent, defined as any parent of a child with ASD who is enrolled in a public school in the Commonwealth and receives special education, by (i) providing assistance, resources, and support to any eligible parent in meeting the requirements to receive an RBT credential and (ii) coordinating with the school board of the school division in which the child of an RBT-credentialed parent is enrolled to set up a volunteer position for the parent to provide assistance as an RBT in his child's special education program under the supervision of a licensed behavior analyst or other qualified ABA individual. The bill provides that funds appropriated for the at-risk add-on or for support services from basic school aid, pursuant to relevant law, may be used to fund the Pilot Program. Finally, the bill requires the Board of Education to report annually to the Governor and the Generally Assembly by October 1 of each year for the duration of the Pilot Program on the progress of the Pilot Program. The provisions of the bill expire on July 1, 2027."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb96"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; offered 01/10/24 24102048D",
+      "date": "2024-01-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Education and Health",
+      "date": "2024-01-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Assigned Education and Health Sub: Public Education",
+      "date": "2024-01-24",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Continued to 2025 in Education and Health (15-Y 0-N)",
+      "date": "2024-02-08",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Left in Education and Health",
+      "date": "2024-11-19",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Stanley",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Stanley\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB96",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB96/text/SB96",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2024-01-04",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB96",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:51Z"
+  }
+}

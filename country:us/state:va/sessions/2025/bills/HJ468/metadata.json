@@ -1,0 +1,101 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HJ468",
+  "title": "Higher education institutions, public; JLARC to study cost efficiency.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "joint resolution"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Study; JLARC; cost efficiency of  public institutions of higher education in the Commonwealth; report.  Directs the Joint Legislative Audit and Review Commission  (JLARC) to study the cost efficiency of public institutions of higher education  in the Commonwealth and to identify opportunities to reduce the cost of public  higher education in the Commonwealth. In conducting this study, JLARC is  directed to examine the full range of costs for in-state tuition and room and  board at each public institution of higher education in the Commonwealth, to  compare and consider the amount of funding appropriated by the state to each  public institution of higher education since 2012, and to provide a  comprehensive update on the status of the implementation of its recommendations  pursuant to House Joint Resolution 108 (2012). The resolution requires JLARC to complete its meetings for the first year by  November 30, 2025, and for the second year by November 30, 2026, and requires  the chairman to submit to the Division of  Legislative Automated Systems an executive summary of its findings and  recommendations no later than the first day of the next Regular Session of the  General Assembly for each year."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-hj468"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-13-2025 25103224D",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Rules",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Left in Rules",
+      "date": "2025-02-04",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Singh",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Singh\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-13-2025 25103224D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/HJ468/text/HJ468",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-13",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/HJ468",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:51Z"
+  }
+}

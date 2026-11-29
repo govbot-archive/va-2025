@@ -1,0 +1,124 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB1464",
+  "title": "Asphalt recycling equipment; tax credit for purchase of reprocessing existing asphalt materials.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Tax credit; purchase of asphalt  recycling equipment for reprocessing existing asphalt materials from pavements  and roadways; report. Creates a nonrefundable tax credit for taxable years 2025 and 2026 in an amount equal to 20 percent of the  purchase price, as defined in the bill, paid during  the taxable year for asphalt recycling equipment. The bill defines asphalt  recycling equipment as machinery and equipment that is  used to reclaim, recycle, or reprocess existing asphalt materials from  pavements and roadways in the Commonwealth and that has been certified by the  Department of Environmental Quality as being integral to the recycling process.  The bill provides a $3 million aggregate annual cap on the number of credits to  be distributed, as administered by the Department of Taxation, and an annual cap of 40 percent of the taxpayer's  liability for taxes for any taxable year. Any credit  not used for the taxable year in which the purchase  price for recycling machinery was paid may be carried over for the next 10  years until the total credit amount is used.  Finally, the bill requires the Department of Taxation, in  consultation with the Department of Environmental Quality and the Department of Transportation, to submit a  report to the Chairmen of the House Committee on Finance and Senate Committee  on Finance and Appropriations no later than December 1,  2025, on the number of claims for such credit  and any impact to environmental quality and pavement performance resulting from  the use of asphalt recycling equipment."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb1464"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Presented and ordered printed 25105311D",
+      "date": "2025-01-17",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Finance and Appropriations",
+      "date": "2025-01-17",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Impact statement from TAX (SB1464)",
+      "date": "2025-01-27",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Passed by indefinitely in Finance and Appropriations (15-Y 0-N)",
+      "date": "2025-01-28",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "deferral"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "David W. Marsden",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"David W. Marsden\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Presented and ordered printed 25105311D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB1464/text/SB1464",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-17",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: SB1464F161",
+      "links": [
+        {
+          "url": "https://lisdoc.blob.core.windows.net/filesdev/1029682.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB1464",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:50Z"
+  }
+}

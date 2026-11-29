@@ -1,0 +1,101 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB1362",
+  "title": "Real estate brokers, etc.; criminal history information check.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Department of Professional and Occupational Regulation;  real estate brokers, sales persons and rental location agents; criminal history  information; self-certification. Provides that the Real Estate Board must  require each applicant for licensure to submit fingerprints and provide  personal descriptive information to be forwarded to the Federal Bureau of  Investigation to obtain criminal history record information regarding such  applicant. The bill requires the Board to require an applicant for licensure to self-certify on  his application whether he has any prior criminal convictions. The bill  provides that if the Board has not yet received an applicant's criminal history  record but his application is otherwise complete and Board approved and such  applicant has certified that he has no prior criminal history, the Board will  issue a real estate license to such applicant. If the Board later receives such  applicant's criminal history record and it indicates a previously undisclosed  criminal history, the Board shall immediately terminate such applicant's license and refer the application for further  review. The bill states that if an applicant certifies on  the application that he has a prior criminal history the Board shall  refer the application for further review to determine whether a license shall  be issued."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb1362"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-13-2025 25103192D",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on General Laws and Technology",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Stricken at request of Patron in General Laws and Technology (15-Y 0-N)",
+      "date": "2025-01-22",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Todd E. Pillion",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Todd E. Pillion\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-13-2025 25103192D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB1362/text/SB1362",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-13",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB1362",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:50Z"
+  }
+}

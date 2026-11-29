@@ -1,0 +1,115 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB1346",
+  "title": "Virginia Opportunity Scholarship Grant Program; established.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Public schools; Virginia Opportunity Scholarship Grant  Program established. Establishes the Virginia Opportunity Scholarship Grant  Program, to be administered and managed by the Department of the Treasury pursuant  to guidelines developed by the Board of Education in  collaboration with the Department of the Treasury, for the purpose of  ensuring that all children in the Commonwealth have access to quality  educational opportunities by annually awarding a grant in the amount of $5,000  per eligible student, as that term is outlined in  the bill, for up to 10,000 eligible students each year. The bill requires the  grant funds awarded pursuant to the Program to be used to support qualified  educational expenses of attending an accredited private school in the  Commonwealth, as enumerated by the bill. The bill also (i) directs the Board of  Education, in collaboration with the Department of the Treasury, to develop  guidelines for the implementation and administration of the Program; (ii)  requires the Board of Education to develop and make available to each school  board and each school board to make available to parents at the start of each  school year informational materials relating to the Program; and (iii) requires the Department of Education to annually collect  data on and include as a part of the Board of Education's Annual Report on the  Condition and Needs of Public Schools in Virginia the  total student participation in the Program."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb1346"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-13-2025 25102931D",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Education and Health",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Assigned Education sub: Public Education",
+      "date": "2025-01-20",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Passed by indefinitely in Education and Health (9-Y 6-N)",
+      "date": "2025-01-23",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "deferral"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Emily M. Jordan",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Emily M. Jordan\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-13-2025 25102931D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB1346/text/SB1346",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-13",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB1346",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:52Z"
+  }
+}

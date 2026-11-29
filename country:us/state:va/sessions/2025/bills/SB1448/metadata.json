@@ -1,0 +1,147 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB1448",
+  "title": "Resource intensive facilities; permitting reqmts., Resource Intensive Facility Fee Fund established.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Permitting requirements for resource intensive facilities,  Resource Intensive Facility Fee Fund established; report. Directs the Department of Environmental Quality to  develop a required permitting process for the construction  and operation of resource intensive facilities (RIF),  as defined in the bill, to protect the Commonwealth's natural resources  environment and the public health. The bill requires the Department to consult  with certain state agencies and relevant stakeholders to assist in the  development of any conditions and standards for such permit  and establishes the Resource Intensive Facility Fee Fund sourced by fees  collected by the owner or operator of an RIF to help  with the cost of the Department to administer the permit. The bill requires the  Department to prepare an annual report explaining the permit status of each RIF  and make such report publicly available on its website  by October 1 of each year. Prior  to the effective date of the required permitting process, the bill  requires the Department to establish an advisory panel consisting of representatives of the Department of Forestry, the State Corporation Commission, the  Department of Energy, the Virginia Economic  Development Partnership Authority, and other relevant stakeholders to assist in  developing the initial criteria for the permit and to report its findings and recommendations to the  Governor and the Chairmen of the House Committees on Agriculture, Chesapeake  and Natural Resources and Labor and Commerce and the  Senate Committees on Agriculture, Conservation and Natural Resources and Commerce  and Labor no later than December 1, 2025. The required  permitting portion of the bill has a delayed effective date of July 1,  2027."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb1448"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Presented and ordered printed 25104158D",
+      "date": "2025-01-17",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Agriculture, Conservation and Natural Resources",
+      "date": "2025-01-17",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (SB1448)",
+      "date": "2025-01-27",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Reported from Agriculture, Conservation and Natural Resources and rereferred to Finance and Appropriations (10-Y 4-N)",
+      "date": "2025-01-28",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Rereferred to Finance and Appropriations",
+      "date": "2025-01-28",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Left in Finance and Appropriations",
+      "date": "2025-02-05",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Richard H. Stuart",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Richard H. Stuart\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Presented and ordered printed 25104158D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB1448/text/SB1448",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-17",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: SB1448F122",
+      "links": [
+        {
+          "url": "https://lisdoc.blob.core.windows.net/filesdev/1030922.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB1448",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:50Z"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB898",
+  "title": "Teachers; employment and licensure, locally awarded subject matter expert teaching credentials.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Teachers; employment and licensure;  locally awarded subject matter expert teaching credentials. Establishes,  enumerates criteria for, and permits a division superintendent or a  comprehensive community college to issue a locally awarded subject matter  expert teaching credential, valid for a period not to exceed three years, to  any individual who demonstrates expertise in content or subject matter area in  order for such individual to provide instruction or coursework in a  corresponding non-core subject or course, as that  term is defined in the bill, in grades six through 12 at any public  school in the Commonwealth or at a comprehensive community college in the  Commonwealth, including dual enrollment or concurrent enrollment courses. The bill delineates the criteria for issuance  of such locally awarded subject matter expert teaching credential. The bill  also contains several provisions relating to the employment of individuals  under a locally awarded subject matter expert  teaching credential, including (i) permitting any school division or  institution of higher education to hire any such individual on a full-time or  part-time basis to teach a non-core subject or course;  (ii) requiring any such individual to be subject to a background clearance  check and the fingerprinting and criminal history records check requirements  required as a condition of employment of any applicant who is offered or  accepts employment at a school division pursuant to applicable law; (iii) requiring each employing school board to assign an  individual employed by such school board as a mentor to supervise any  individual issued a subject matter expert teaching credential; and (iv) permitting any division superintendent to renew  an individual's locally awarded subject matter expert teaching credential for a  period not to exceed three additional years, provided that such individual  receives satisfactory performance evaluations for each year of the original  three-year locally awarded subject matter teaching credential. Finally, the bill  requires each school division to annually report to the Department of Education  the number of locally awarded subject matter expert teaching credentials issued  for part-time and full-time teaching positions."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb898"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-08-2025 25104346D",
+      "date": "2025-01-05",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Education and Health",
+      "date": "2025-01-05",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (SB898)",
+      "date": "2025-01-15",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Assigned Education sub: Public Education",
+      "date": "2025-01-23",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Failed to report (defeated) in Education and Health (6-Y 9-N)",
+      "date": "2025-01-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-failure"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Craig",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Craig\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-08-2025 25104346D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB898/text/SB898",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-05",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: SB898F122",
+      "links": [
+        {
+          "url": "https://lisdoc.blob.core.windows.net/filesdev/1020651.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB898",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:52Z"
+  }
+}

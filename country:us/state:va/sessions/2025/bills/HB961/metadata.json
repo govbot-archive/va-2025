@@ -1,0 +1,143 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB961",
+  "title": "Income tax, state; Virginia local journalism sustainability credits.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Virginia local journalism sustainability taxcredits. Creates a nonrefundable income tax  credit for eligiblelocal newspaper publishers, defined in the bill, for  compensationpaid to local news journalists. The credit is equal to (i) for thefirst taxable year in which the credit is  claimed, the lesser of10 percent of the actual amounts paid in wages to local  news journalistsduring such taxable year or $5,000 and  (ii) in subsequent taxableyears, the lesser of  five percent of the actual amounts paid in wagesto local news  journalists during such taxable year or $2,500. Thecredit includes an  aggregate cap of $5 million per taxable year. The bill also creates a nonrefundable incometax credit for  eligible small businesses with fewer than 50 employeesfor certain expenses  incurred for local media advertising in a localnewspaper or in a broadcast of  a local radio or television station.The credit is equal to (i) for the first taxable year in which thecredit is  claimed, the lesser of 80 percent of the actual amountspaid or incurred for  qualified local media advertising expenses or$4,000 and  (ii) in subsequent taxable years, the lesser of 50 percentof the actual  amounts paid or incurred for qualified local mediaadvertising expenses during  such taxable year or $2,000. The creditincludes an aggregate cap of $10  million per taxable year. Each of the credits may be claimed in taxableyears beginning  on and after January 1, 2024, but before January 1, 2029."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-hb961"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; offered 01/10/24 24101547D",
+      "date": "2024-01-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Finance",
+      "date": "2024-01-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Assigned Finance sub: Subcommittee #1",
+      "date": "2024-01-25",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Impact statement from TAX (HB961)",
+      "date": "2024-01-28",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Subcommittee recommends continuing to 2025 with amendment(s)  (Voice Vote)",
+      "date": "2024-01-29",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Continued to 2025 with amendment(s)  in Finance (Voice Vote)",
+      "date": "2024-01-31",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Left in Finance",
+      "date": "2024-11-18",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Lopez",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Lopez\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB961",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/HB961/text/HB961",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2024-01-29",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/HB961",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:50Z"
+  }
+}

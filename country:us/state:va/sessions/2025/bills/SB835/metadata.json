@@ -1,0 +1,123 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB835",
+  "title": "Virginia College Opportunity Endowment and Fund; established, report.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Commonwealth Savers Plan; Virginia College Opportunity  Endowment and Fund established; report. Establishes (i) the Endowment  Scholarship Program for the purpose of providing scholarships to students at eligible  institutions, as defined in the bill; (ii) the Virginia College Opportunity  Endowment as an agency of the Commonwealth for the purpose of establishing and  administering the Endowment Scholarship Program; (iii) as a subfund of the  Commonwealth Savers Plan's fund, the DB529 Fund for the purpose of holding in  trust the assets of prepaid tuition contracts to meet contractual obligations;  (iv) as a subfund of the Commonwealth Savers Plan's fund, the Virginia College  Opportunity Fund (the Opportunity Fund), into which certain funds from the  DB529 Fund shall be deposited for the purpose of funding, by income generated  from investments of such deposits, the Endowment Scholarship Program and other  programs established for the purpose of enhancing educational access and  affordability for students with recognized financial need, as set forth in the  bill; and (v) the College Opportunity Investment Advisory Committee for the  purpose of making recommendations to and assisting the General Assembly in  determining the prudence of directing deposits, and the amounts of any such  deposits, of actuarial surpluses of the Commonwealth Savers Plan from the DB529  Fund into the Opportunity Fund.  The bill requires the board of the Commonwealth Savers Plan to  (a) after the fiscal year beginning on July 1, 2025, deposit $500 million into  the Opportunity Fund from the DB529 Fund; (b) each fiscal year thereafter, in  accordance with the timeline set forth in the bill, submit to the General  Assembly a report on the funded status, as defined by applicable law, of the  DB529 Fund and the recommendation of the College Opportunity Investment  Advisory Committee as to the prudence of directing deposits of additional  actuarial surpluses of the Plan from the DB529 Fund into the Opportunity Fund;  and (c) each subsequent year, deposit additional actuarial surpluses into the  Opportunity Fund in accordance with the provisions of the bill. Finally, the  bill contains provisions (1) relating to voluntary contributions to the  Opportunity Fund for the purpose of receiving tax fund contributions and income  tax deductions; (2) exempting from mandatory disclosure requirements certain  information contained in a public record relating to the Commonwealth Savers  Plan or the Virginia College Opportunity Endowment and Fund, and (3)  authorizing the College Opportunity Investment Advisory Committee to hold  closed meetings for certain purposes."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb835"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-08-2025 25102163D",
+      "date": "2025-01-01",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Finance and Appropriations",
+      "date": "2025-01-01",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (SB835)",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Left in Finance and Appropriations",
+      "date": "2025-02-05",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Surovell",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Surovell\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-08-2025 25102163D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB835/text/SB835",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-01",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: SB835F122",
+      "links": [
+        {
+          "url": "https://lisdoc.blob.core.windows.net/filesdev/1025057.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB835",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:51Z"
+  }
+}

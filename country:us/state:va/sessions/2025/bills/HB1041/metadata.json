@@ -1,0 +1,151 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1041",
+  "title": "Health insurance; cost-sharing, pharmacy benefits managers' compensation and duties, civil penalty.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Health insurance; cost-sharing; pharmacy benefits managers' compensation and duties: civil penalty. Amends provisions related to rebates provided by carriers and health benefit plans to health plan enrollees by defining 'defined cost-sharing,' 'price protection rebates,' and 'pharmacy benefits management services.' The bill requires that an enrollee's defined cost-sharing for each prescription drug be calculated at the point of sale based on a price that is reduced by an amount equal to at least 80 percent of all rebates received or expected to be received in connection with the dispensing or administration of the prescription drug.The bill prohibits a pharmacy benefits manager from deriving income from pharmacy benefits management services provided to a carrier or health benefit plan except for income derived from a pharmacy benefits management fee. The bill requires the amount of any pharmacy benefits management fees to be set forth in the agreement between the pharmacy benefits manager and the carrier or health benefit plan and that such fee not be based on the acquisition cost or any other price metric of a drug; the amount of savings, rebates, or other fees charged, realized, or collected by or generated based on the activity of the pharmacy benefits manager; or the amount of premiums, deductibles, or other cost-sharing or fees charged, realized, or collected by the pharmacy benefits manager from enrollees or other persons on behalf of an enrollee. The bill requires a pharmacy benefits manager to annually certify to the State Corporation Commission that it has met certain requirements.The bill establishes a pharmacy benefits manager duty, which includes the duties of care and good faith and fair dealing, owed to any enrollee, provider, or health benefit plan that receives pharmacy benefits management services from the pharmacy benefits manager or that furnishes, covers, receives, or is administered a unit of a prescription drug for which the pharmacy benefits manager has provided pharmacy benefits management services. The bill requires the Commission to define by regulation the scope of such duty and provides for a private cause of action for any person aggrieved by the breach of such duty."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-hb1041"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; offered 01/10/24 24104998D",
+      "date": "2024-01-10",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Labor and Commerce",
+      "date": "2024-01-10",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Assigned L & C sub: Subcommittee #1",
+      "date": "2024-01-23",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Impact statement from DPB (HB1041)",
+      "date": "2024-02-01",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Subcommittee recommends continuing to 2025 (Voice Vote)",
+      "date": "2024-02-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Continued to 2025 in Labor and Commerce (Voice Vote)",
+      "date": "2024-02-08",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Left in Labor and Commerce",
+      "date": "2024-11-18",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Israel D. O'Quinn",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Israel D. O'Quinn\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Chris S. Runion",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Chris S. Runion\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB1041",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/HB1041/text/HB1041",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2024-02-02",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/HB1041",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:52Z"
+  }
+}

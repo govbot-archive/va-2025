@@ -1,0 +1,100 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB1434",
+  "title": "Solar photovoltaic project; decisions of localities, regional energy plans.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Solar photovoltaic project; siting. Requires the  Department of Energy's Division of Renewable Energy and Energy Efficiency to  establish regional planning targets for each planning district for energy  production and energy efficiency. The bill requires such targets to be included  in the Virginia Energy Plan and for each planning district commission to amend  its regional strategic plan to include a regional energy plan that meets such  targets. The bill requires localities to incorporate into their comprehensive  plans energy production and energy efficiency targets based on their planning  district commission's regional strategic plan.  The bill requires the Director of the Department of Energy to  convene an Interagency Solar Advisory Committee for the purposes of reviewing  solar photovoltaic project proposals and issuing advisory opinions on such  proposals when requested. The Advisory Committee is  required to review each proposal and to issue an advisory opinion within 120  days and provide such opinion to the relevant locality. In reviewing a  proposal, the bill requires the Advisory Committee to consider (i) regional  planning targets for the relevant planning district;  (ii) the goals of the Commonwealth Clean Energy  Policy; (iii) renewable energy portfolio  requirements; (iv) cost effectiveness; (v) the project's proximity to existing energy  infrastructure; (vi) any  impacts to natural, historical, or cultural resources;  (vii) any impacts to historically economically disadvantaged communities; and (viii) any other factor the Advisory Committee deems  relevant. The bill requires localities to review and consider such advisory  opinion before making decisions regarding a solar photovoltaic project."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb1434"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Presented and ordered printed 25104843D",
+      "date": "2025-01-17",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Commerce and Labor",
+      "date": "2025-01-17",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Incorporated by Commerce and Labor (SB1190-Deeds) (15-Y 0-N)",
+      "date": "2025-01-24",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Jeremy S. McPike",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jeremy S. McPike\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Presented and ordered printed 25104843D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB1434/text/SB1434",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-17",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB1434",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:50Z"
+  }
+}

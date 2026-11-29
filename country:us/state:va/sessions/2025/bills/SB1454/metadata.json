@@ -1,0 +1,102 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB1454",
+  "title": "Voter registration; systematic citizenship verification program.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Voter registration; systematic citizenship verification  program. Provides that the Department of Elections is required to implement policies and procedures necessary to ensure  that processes are in place to validate voter registrations and prevent noncitizens from registering to vote. Such processes  must include (i) cooperation with state agencies to ensure that noncitizen registrations are not included in the  registrations forwarded to the Department; (ii)  effective utilization of all data available for identifying noncitizens, including data provided by state and  federal agencies; (iii) a  monthly systematic review of the voter registration system to identify noncitizens; and (iv) display of messages communicating  the citizenship requirements for registration and penalties for violation. The  bill also requires jury  commissioners to collect information obtained from those persons not qualified  to serve on a jury as a result of a condition that would also make them unqualified to  register to vote. The sheriff, clerk of court, or other official responsible  for maintaining such information provided by the commissioners is required to  regularly transmit such information to the general registrar for the locality  or localities served by such official. The bill requires general registrars to  utilize such information to identify voters who are no longer qualified to vote  and to initiate list maintenance procedures."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb1454"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Presented and ordered printed 25104789D",
+      "date": "2025-01-17",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Privileges and Elections",
+      "date": "2025-01-17",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Passed by indefinitely in Privileges and Elections (8-Y 7-N)",
+      "date": "2025-01-28",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "deferral"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Glen H. Sturtevant, Jr.",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Glen H. Sturtevant, Jr.\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Presented and ordered printed 25104789D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB1454/text/SB1454",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-17",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB1454",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:52Z"
+  }
+}

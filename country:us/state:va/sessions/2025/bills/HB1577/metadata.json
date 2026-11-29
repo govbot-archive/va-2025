@@ -1,0 +1,164 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB1577",
+  "title": "Centralized local government reporting system; unfunded mandates on localities.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Centralized local government reporting system; unfunded  mandates on localities. Requires the Department  of Planning and Budget to establish a centralized electronic reporting system for  all locality reporting requirements, including those required by state  agencies. The bill also creates the Unfunded Mandate Review Task Force (the  Task Force) consisting of four members of the General Assembly and five  members appointed by the Governor. The bill states that localities may  submit proposals to the Task Force for alternative approaches to implementing  any unfunded mandate, defined in the bill, and provides that the Task Force shall:  (i) meet quarterly to review  proposals from localities regarding alternative approaches to implementing  unfunded mandates;  (ii) establish criteria for  evaluating local proposals, including cost-effectiveness, achievement of  mandate objectives, impact on public health and safety, and administrative  feasibility;  (iii) approve or deny local  proposals within 90 days of submission;  (iv) monitor implementation of  approved alternatives;  (v) maintain records of all  decisions and the rationale  behind such decisions; and  (vi) submit annual reports to the  General Assembly by November 1 of each year detailing its activities,  decisions, and recommendations.  The bill further provides that any bill that includes an  unfunded mandate approved by the General Assembly shall have an implementation  delay beginning at the end of the session in which the mandate was passed and  ending at the adjournment of the following session; however, a bill containing  an unfunded mandate that includes an emergency declaration shall not be subject  to these requirements and shall be implemented immediately or on the date of  implementation described in the bill containing the emergency mandate."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-hb1577"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-08-2025 25101442D",
+      "date": "2024-12-30",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Counties, Cities and Towns",
+      "date": "2024-12-30",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Assigned CCT sub: Subcommittee #3",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Placed on Counties, Cities and Towns Agenda",
+      "date": "2025-01-16",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (HB1577)",
+      "date": "2025-01-16",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Left in Counties, Cities and Towns",
+      "date": "2025-02-04",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Wren M. Williams",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Wren M. Williams\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Eric Phillips",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Eric Phillips\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-08-2025 25101442D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/HB1577/text/HB1577",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2024-12-30",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Amendment: HB1577AHC2",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/HB1577/text/HB1577AHC2",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Impact Statement: HB1577F122",
+      "links": [
+        {
+          "url": "https://lisdoc.blob.core.windows.net/filesdev/1021705.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/HB1577",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:51Z"
+  }
+}

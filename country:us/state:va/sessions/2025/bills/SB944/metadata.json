@@ -1,0 +1,103 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB944",
+  "title": "Natural gas utilities; retail supply choice, report.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Natural gas utilities; retail supply  choice; work group; report.  Allows every person access to distribution service or retail natural gas  from a natural gas utility authorized to provide natural gas service to the  area where the service will be received. The bill prohibits a public entity  from adopting an ordinance, resolution, or any other requirement that limits or  prohibits customers from acquiring natural gas service and supply from both  utility and non-utility gas companies. The bill prohibits public entities from  denying building permits solely based on a proposed utility provider and  directs public entities to ensure that all applicable permits and fees are  reasonable, as compared to other utility providers, and do not restrict an applicant's  ability to use the services of an authorized utility provider. The bill also  directs the Department of Energy to convene a work group for the purposes of  evaluating the impact of critical infrastructure sectors on natural gas service  or natural gas supply choice and the impact of any public entity restricting a  critical infrastructure sector from acquiring fuel and to submit a report of  its findings and recommendations by November 1, 2025."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb944"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-08-2025 25102169D",
+      "date": "2025-01-06",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Rules",
+      "date": "2025-01-06",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Passed by indefinitely in Rules (8-Y 4-N)",
+      "date": "2025-01-24",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "deferral"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "DeSteph",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"DeSteph\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-08-2025 25102169D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB944/text/SB944",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-06",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB944",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:51Z"
+  }
+}

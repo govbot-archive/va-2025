@@ -1,0 +1,144 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB698",
+  "title": "Dam Safety, Flood Prevention, and Protection Assistance Fund; percentage of funds available.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Dam Safety, Flood Prevention, and Protection Assistance Fund; percentage of funds available; owner match requirements. Reduces from 50 percent to 30 percent the project match required of applicants to receive funds from the Dam Safety, Flood Prevention, and Protection Assistance Fund for grants (i) to a local government that owns a dam, (ii) to a local government for a dam located within the locality, or (iii) to a private entity that owns a dam for the design, repair, and safety modifications of such a dam if it is identified in a safety report. The bill provides that grants made from the Fund to a local government or private entity for the determination of the hazard classification for impounding structures, dam break analysis, the mapping and digitization of dam break inundation zones, incremental damage analysis, and other engineering requirements shall require no more than a 10 percent match by the applicant except that such applicant shall be required to provide a minimum of $5,000 of the cost of the project, if funded, and such match provided by such applicant may be used to pay the application fees for the necessary impounding structure operation and maintenance certificate. The bill removes the 50 percent limit on matching grants that owners of impounding structures may be eligible for from the Fund and other sources of funding available to the Director of the Department of Conservation and Recreation to assist in the development of dam break inundation zone maps and for conducting incremental damage assessments in accordance with the Virginia Impounding Structure Regulations. The bill also removes the limitation that the total amount of expenditures for grants in any fiscal year are not to exceed 50 percent of the total noninterest or income deposits made to the Fund during the previous fiscal year together with the total amount collected in interest or income from the investment of moneys in the Fund from the previous year as determined at the beginning of the fiscal year."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb698"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Presented and ordered printed 24103054D",
+      "date": "2024-01-19",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Agriculture, Conservation and Natural Resources",
+      "date": "2024-01-19",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Impact statement from DPB (SB698)",
+      "date": "2024-01-23",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Reported from Agriculture, Conservation and Natural Resources (15-Y 0-N)",
+      "date": "2024-01-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Rereferred to Finance and Appropriations",
+      "date": "2024-01-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Continued to 2025 in Finance and Appropriations (12-Y 3-N)",
+      "date": "2024-02-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Left in Finance and Appropriations",
+      "date": "2024-11-19",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "French",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"French\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Presented and ordered printed 24103054D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB698/text/SB698",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2024-01-19",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB698",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:50Z"
+  }
+}

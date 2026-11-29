@@ -1,0 +1,133 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB240",
+  "title": "Income tax, state; contributions to Virginia College Savings Plan accounts, report.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Income tax; contributions to Virginia College Savings Planaccounts; report. Increases the maximum individual income tax deduction foramounts paid or contributed to a prepaid tuition contract or college savingstrust account entered into with the Virginia College Savings Plan from $4,000to $7,500 in taxable year 2024, $11,000 in taxable year 2025, and $15,000 fortaxable year 2026 and thereafter. Such amount shall be adjusted for changes inthe Consumer Price Index for All Urban Consumers (C-CPI-U) beginning in taxableyear 2024. The deduction is limited to $4,000 for taxpayers with federaladjusted gross income that is greater than $100,000 for an individual or$200,000 for married persons filing a joint return.The bill also creates an individual or corporate deduction, asapplicable, of up to $4,000 for the amount a child day center or child dayprogram paid or contributed to a customer's or client's prepaid tuitioncontract or college savings trust account entered into with the Virginia CollegeSavings Plan.The bill also provides a nonrefundable income tax credit fortaxable years 2024 through 2028 for 35 percent of expenses incurred by abusiness during the taxable year for contributions into a Virginia CollegeSavings Plan account owned by an employee of the business. If the employeereceiving the contribution is a qualified employee, as defined in the bill, thebill specifies that the credit shall not exceed $500 annually for each suchemployee. If the employee receiving the contribution is a qualified employeewho is not highly compensated, as defined in the bill, the bill specifies thatthe credit shall not exceed $1,000 annually for each such employee. The billprovides that the total amount of tax credits available for a calendar year shallnot exceed $5 million and that any unused tax credit may be carried over forfive years."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-hb240"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; offered 01/10/24 24101386D",
+      "date": "2024-01-04",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Finance",
+      "date": "2024-01-04",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Assigned Finance sub: Subcommittee #1",
+      "date": "2024-02-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Impact statement from TAX (HB240)",
+      "date": "2024-02-04",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Continued to 2025 in Finance (Voice Vote)",
+      "date": "2024-02-07",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Left in Finance",
+      "date": "2024-11-18",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "McQuinn",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"McQuinn\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB240",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/HB240/text/HB240",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2024-01-30",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/HB240",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:51Z"
+  }
+}

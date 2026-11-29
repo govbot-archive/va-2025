@@ -1,0 +1,131 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB230",
+  "title": "Electric utilities; energy efficiency programs, duty to implement the Energy Policy, etc.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Electric utilities; energy efficiency programs; duty to implement the Energy Policy of the Commonwealth; RPS program requirements; competitive procurement. Provides that 'in the public interest' for the purpose of assessing energy efficiency programs means that the State Corporation Commission determines that the program is cost-effective and directs the Commission to initiate a proceeding no later than December 31, 2025, to establish a single, consistent cost-effectiveness test for use in evaluating proposed energy efficiency programs.The bill provides (i) that 'total electric energy' for purposes of the RPS Program requirements does not include energy sold to certain customers purchasing 100 percent renewable energy and (ii) that in any RPS program compliance year, any electric energy that was generated in the previous calendar year from certain nuclear generating plants, or any zero-carbon electric generating facilities, including small modular nuclear reactors and green hydrogen facilities, will reduce the utility's RPS Program requirements by an equivalent amount.The bill provides that the Commission and its staff have the affirmative duty to ensure the Commonwealth implements the Energy Policy of the Commonwealth at the lowest reasonable cost, taking into account all cost-effective demand-side management options and the security and reliability benefits of the regional transmission entity to which each incumbent electric utility has joined.The bill requires that for certain required petitions by Appalachian Power and Dominion Energy Virginia for approvals to construct, acquire, or purchase the generating capacity using energy derived from sunlight or onshore wind, at least 35 percent of such generating capacity is from the purchases of energy from solar or onshore wind facilities owned by persons other than such utilities. Current law requires 35 percent of such generating capacity to be from the purchases of energy from solar or onshore wind facilities owned by persons other than such utilities."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb230"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; offered 01/10/24 24104990D",
+      "date": "2024-01-09",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Commerce and Labor",
+      "date": "2024-01-09",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Impact statement from SCC (SB230)",
+      "date": "2024-02-05",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Senate committee, floor amendments and substitutes offered",
+      "date": "2024-02-05",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Continued to 2025 in Commerce and Labor (15-Y 0-N)",
+      "date": "2024-02-05",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Left in Commerce and Labor",
+      "date": "2024-11-18",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Hashmi",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Hashmi\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; offered 01/10/24 24104990D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB230/text/SB230",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2024-01-09",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB230",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:52Z"
+  }
+}

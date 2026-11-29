@@ -1,0 +1,111 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB376",
+  "title": "Health insurance; limit on cost-sharing payments for prescription drugs under certain plans.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Health insurance; limit on cost-sharing paymentsfor  prescription drugs under certain plans. Requires each carrierthat offers a  health plan in either the individual or small groupmarket to ensure that at  least 50 percent of all health plans offeredby the carrier, or at least one  health plan if the carrier offersfewer than two  health plans, in each rating area and in each of thebronze, silver, gold, and  platinum levels of coverage in the individualand small group market conform with the following: (i) a  plan thatoffers a silver, gold, or platinum level of coverage limits a person'scost-sharing payment  for prescription drugs covered under the planto an amount that does not exceed  $100 per 30-day supply of the prescriptiondrug and (ii) a plan that offers a  bronze level of coverage limitsa person's cost-sharing payment for  prescription drugs covered underthe plan to an amount that does not exceed  $150 per 30-day supplyof the prescription drug. The bill provides that such  limits applyat any point in the benefit design, including before and after any applicable deductible is reached. The bill requires that  any plansoffered to meet its requirements are (a) clearly and  appropriatelynamed to aid the consumer or plan sponsor  in the plan selection processand (b) marketed in the same manner as other  plans offered by thehealth insurance carrier. The provisions of the bill apply with respectto health plans entered into, amended,  extended, or renewed on orafter January 1, 2025."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb376"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; offered 01/10/24 24104907D",
+      "date": "2024-01-09",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Commerce and Labor",
+      "date": "2024-01-09",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Continued to 2025 in Commerce and Labor (15-Y 0-N)",
+      "date": "2024-01-22",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Left in Commerce and Labor",
+      "date": "2024-11-18",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Boysko",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Boysko\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB376",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB376/text/SB376",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2024-01-10",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB376",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:51Z"
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB1111",
+  "title": "Public schools; student support services, student personal information and data security, report.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Public schools; student support services; student personal  information and data security; registration; requirements; grants; report. Requires  any student support agency, as defined by the bill, to register with the  Department of Education in order to provide any student support programs, as  defined by the bill, to students enrolled in any public elementary or secondary  school in the Commonwealth. The bill establishes several requirements for the registration of any student support agency  relating to the protection of any student personal information collected by any  student support agency, including (i) requiring such agencies to adopt certain  policies, procedures, and protocols designed to ensure the continued security,  integrity, and confidentiality of student personal information; (ii) requiring the Department to ensure any student support agency  obtains informed consent from the parent of any student or, if such student is  18 years of age or older, the student prior to collecting or using any student  personal information; (iii) requiring the Department to develop a standard  memorandum of understanding and each student support agency and school board to execute a memorandum of understanding  establishing authorizations and limitations relating to the transmission,  collection, and use of student personal information; (iv) requiring the  Department to establish and administer a grant program for the purpose of  awarding grants to certain student support agencies for data security upgrades,  training for staff, and third-party audits; (v) prohibiting any student support  agency from using or sharing student personal information for certain purposes  set forth in the bill, including sharing any such student personal information  for use in targeted advertising; (vi) requiring the Department to establish  certain programs and provide certain resources to support certain registered  student support agencies and school boards in effectively and efficiently  providing student support programs in compliance with the provisions of the  bill; and (vii) requiring the Department to conduct an annual audit of a  certain percentage of registered student support agencies to ensure compliance  with the provisions of the bill and establishing provisions relating to  consequences for failure of the audit or otherwise being found in violation of  the provisions of the bill."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb1111"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-08-2025 25104475D",
+      "date": "2025-01-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Education and Health",
+      "date": "2025-01-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (SB1111)",
+      "date": "2025-01-19",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Assigned Education sub: Public Education",
+      "date": "2025-01-23",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Reported from Education and Health and rereferred to Finance and Appropriations (15-Y 0-N)",
+      "date": "2025-01-28",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Rereferred to Finance and Appropriations",
+      "date": "2025-01-28",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Stricken at request of Patron in Finance and Appropriations (15-Y 0-N)",
+      "date": "2025-01-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Angelia Williams Graves",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Angelia Williams Graves\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-08-2025 25104475D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB1111/text/SB1111",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-07",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: SB1111F122",
+      "links": [
+        {
+          "url": "https://lisdoc.blob.core.windows.net/filesdev/1023376.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB1111",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:50Z"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB126",
+  "title": "Personal property; tax relief for qualifying vehicles, reimbursement and appropriation.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Personal property tax relief; qualifying vehicles; reimbursement and appropriation. Provides for a portion of the general fund surplus at the close of the immediately preceding fiscal year to be appropriated for increased car tax relief. If more than $250 million in general fund surplus remains after all mandatory assignments under current law, then the total amount the Commonwealth shall pay in reimbursements to localities for providing required tangible personal property tax relief on qualifying vehicles for the immediately following tax year, beginning in tax year 2025, shall be $950 million plus up to 25 percent of the remaining surplus. In such case, the surplus amount would be held in reserve for appropriation for such tax relief and not further assigned by the Comptroller. If less than $250 million in general fund surplus remains after such mandatory assignments, the total amount of reimbursements from the Commonwealth to localities would remain at $950 million, the fixed amount under current law, and the remaining surplus would be assigned by the Comptroller for nonrecurring expenditures. Also beginning in tax year 2025, the bill increases from $20,000 to $30,000 the base vehicle value for which a county, city, or town shall establish its tangible personal property tax rate for each qualifying vehicle and reimbursements from the Commonwealth therefor."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb126"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; offered 01/10/24 24102228D",
+      "date": "2024-01-05",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Finance and Appropriations",
+      "date": "2024-01-05",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Impact statement from TAX (SB126)",
+      "date": "2024-01-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Continued to 2025 in Finance and Appropriations (15-Y 0-N)",
+      "date": "2024-02-06",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Left in Finance and Appropriations",
+      "date": "2024-11-19",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Craig",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Craig\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB126",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB126/text/SB126",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2024-01-08",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB126",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:51Z"
+  }
+}

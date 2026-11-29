@@ -1,0 +1,115 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB910",
+  "title": "Certificate of public need program; phased elimination.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Certificate of public need program; phased elimination.  Creates a three-phase process to eliminate the certificate of public need  requirements for many categories of medical care facilities and projects, with  elimination of the requirement for a certificate of public need (i) for all  medical care facilities other than nursing homes or specialized centers or clinics or that  portion of a physician's office developed for the provision of outpatient or  ambulatory surgery, cardiac catheterization, computed tomographic (CT)  scanning, magnetic resonance imaging (MRI), positron emission tomographic (PET)  scanning, radiation therapy, certain stereotactic  radiotherapy, or proton beam therapy effective July 1, 2025; (ii) for all such services as described in clause (i) at any existing  medical care facility other than nursing homes or specialized centers or clinics or that  portion of a physician's office developed for the provision of outpatient or  ambulatory surgery, cardiac catheterization, computed tomographic (CT)  scanning, magnetic resonance imaging (MRI), positron emission tomographic (PET)  scanning, radiation therapy, certain stereotactic  radiotherapy, or proton beam therapy located outside of a  metropolitan statistical area or in a rural census tract within a metropolitan  statistical area effective July 1, 2026; and (iii) for all medical care  facilities effective July 1, 2027."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb910"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-08-2025 25102043D",
+      "date": "2025-01-05",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Education and Health",
+      "date": "2025-01-05",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Assigned Education sub: Health",
+      "date": "2025-01-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Passed by indefinitely in Education and Health (13-Y 1-N)",
+      "date": "2025-01-16",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "deferral"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Stanley",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Stanley\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-08-2025 25102043D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB910/text/SB910",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-05",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB910",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:51Z"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB860",
+  "title": "Workers' compensation benefits; disorders induced by law-enforcement officers and firefighters.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Workers' compensation benefits; post-traumatic stress  disorder, anxiety disorder, or depressive disorder incurred by law-enforcement  officers and firefighters. Increases from 52 weeks to 500 weeks the maximum  duration after the date of diagnosis that workers' compensation benefits are  payable for post-traumatic stress disorder, anxiety disorder, or depressive  disorder incurred by law-enforcement officers and firefighters acting in the  line of duty. The bill also removes the prohibition on medical treatment,  temporary total incapacity benefits, or temporary partial incapacity benefits  from being awarded beyond four years from the date of the qualifying event that  was the primary cause of the post-traumatic stress disorder, anxiety disorder,  or depressive disorder. Additionally, the bill expands the definition of  law-enforcement officer to include any civilian employed by a county, city, or  town police department or by a sheriff's office as a crime scene investigator  for the purposes of worker's compensation claims related to post-traumatic  stress disorder, anxiety disorder, or depressive disorder."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb860"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-08-2025 25100224D",
+      "date": "2025-01-03",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Commerce and Labor",
+      "date": "2025-01-03",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    },
+    {
+      "description": "Incorporated by Commerce and Labor (SB1301-McPike) (15-Y 0-N)",
+      "date": "2025-01-20",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:50Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Reeves",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Reeves\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-08-2025 25100224D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB860/text/SB860",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-03",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB860",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:50Z"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB2225",
+  "title": "Commonwealth Savers Plan; Access Fund established, report.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Commonwealth Savers Plan; Access Fund established; report. Establishes  the Access Fund as a portion of the Fund of the Commonwealth Savers Plan (the  Plan), to be managed by the governing board of the Plan (the board) as a part  of the Fund but to be accounted for separately from the Fund, into which  certain Fund moneys shall be allocated for the  purpose of supporting the Plan's goal of enhancing the accessibility,  attainability, and affordability of higher education for all citizens of the  Commonwealth. The bill directs the board to (i) establish or identify and fund  certain programs and partnerships to further the goal of enhancing the  accessibility, attainability, and affordability of higher education for all  citizens of the Commonwealth, including programs and partnerships that provide  scholarships, grants, or mentoring and coaching services to certain identified  populations of students; (ii) use certain distributions from the Access Fund,  in accordance with the investment objectives and total return spending policy  described in the bill and the standard of care set forth in applicable law, to  support such programs and partnerships; (iii) appoint an Access Advisory  Committee for the purpose of assisting the board by making recommendations  relating to any such programs and partnerships for which distributions from the  Access Fund could be used; and (iv) submit to relevant  committees of the General Assembly and the Joint Legislative Audit and Review  Commission by December 1 of each year a report on the Plan's activities  relating to the Access Fund for the preceding year. Finally, the bill directs  the Audit and Actuarial Committee to, in addition to its other duties set forth  in applicable law, assess and make recommendations to the  board regarding the availability of Fund moneys  for allocation to the Access Fund."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-hb2225"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-08-2025 25102047D",
+      "date": "2025-01-07",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Appropriations",
+      "date": "2025-01-07",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (HB2225)",
+      "date": "2025-01-22",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Left in Appropriations",
+      "date": "2025-02-04",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Rae Cousins",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Rae Cousins\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-08-2025 25102047D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/HB2225/text/HB2225",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-07",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: HB2225F122",
+      "links": [
+        {
+          "url": "https://lisdoc.blob.core.windows.net/filesdev/1026427.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/HB2225",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:51Z"
+  }
+}

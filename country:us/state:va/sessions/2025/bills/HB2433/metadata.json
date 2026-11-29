@@ -1,0 +1,155 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB2433",
+  "title": "Law-enforcement agencies; use of certain technologies and interrogation practices;.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Law-enforcement agencies; use of certain technologies and  interrogation practices; forensic laboratory accreditation. Directs the Department of Criminal Justice Services to  establish a comprehensive framework for the use of generative artificial  intelligence (AI), machine learning systems, audiovisual surveillance  technologies, and custodial and noncustodial interrogations of adults and  juveniles by law-enforcement agencies, which shall include (i) developing  policies and procedures and publishing model policies for the use of generative  AI, machine learning systems, and audiovisual surveillance technologies and  interrogation practices and (ii) establishing compulsory minimum training standards  for basic training and recertification of law-enforcement officers on the use  of generative AI, machine learning systems, audiovisual surveillance  technologies, and conducting interrogations. The bill provides that the  Department shall establish and publish such model policies by January 1, 2026,  and that all law-enforcement agencies shall adopt policies consistent with such  model policies by July 1, 2026. The bill requires any person employed as a  law-enforcement officer prior to July 1, 2025, to complete the training  required by the bill by January 1, 2029.  The bill also provides that no local law-enforcement agency or  campus police department shall operate a forensic laboratory, defined in the  bill, unless such forensic laboratory is accredited by an accrediting body that  requires conformance to forensic-specific requirements and that is a signatory  to the International Laboratory Accreditation Cooperation (ILAC) Mutual  Recognition Arrangement with a scope of accreditation that covers the testing being  performed. The bill also prohibits local law-enforcement agencies and campus police  departments from purchasing any equipment or instrument that is intended to be  used in forensic laboratory analysis or any breath test device, presumptive  chemical test, or presumptive mobile instrument unless such equipment,  instrument, device, or test has been approved by the Department of Forensic  Science or the Forensic Science Board. Such  provisions of the bill have a delayed effective date of January 1, 2029."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-hb2433"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-08-2025 25100158D",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Public Safety",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Fiscal Impact Statement from Department of Planning and Budget (HB2433)",
+      "date": "2025-01-20",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Assigned PS sub: Public Safety",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Placed on Public Safety Agenda",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Subcommittee recommends striking from the docket (6-Y 0-N)",
+      "date": "2025-01-23",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    },
+    {
+      "description": "Left in Public Safety",
+      "date": "2025-02-05",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:52Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Jackie H. Glass",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jackie H. Glass\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-08-2025 25100158D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/HB2433/text/HB2433",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-08",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: HB2433F122",
+      "links": [
+        {
+          "url": "https://lisdoc.blob.core.windows.net/filesdev/1023453.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/HB2433",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:52Z"
+  }
+}

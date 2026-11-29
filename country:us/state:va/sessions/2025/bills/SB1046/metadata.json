@@ -1,0 +1,103 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB1046",
+  "title": "Data centers; noise abatement.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Data centers; noise abatement. Provides that any local  government land use application required for the siting of a data center shall  be approved only in accordance with certain notice  and noise abatement requirements. The bill provides that residents within a  half-mile radius of the parcel shall receive notice of the proposed data center  and that the data center operator shall hold two neighborhood meetings. The  bill requires a data center operator to design and build the data center to  incorporate sound mitigation methods sufficient to prevent the sound levels  emanating from the data center from exceeding the ambient noise levels that  were observed in a baseline study, as determined by a  third-party acoustic engineer. The bill also provides that upon issuance  of a certificate of occupancy, and for five years  thereafter, the data center operator shall conduct a noise study performed by a  third-party acoustical engineer to document noise levels emanating from the  data center measured at the property line of the nearest property to the data  center property that is planned or zoned for residential land uses, or other noise-sensitive use as reasonably determined by the  locality, during peak operation of the data center mechanical equipment. The  bill also provides that if the data center operator intends to use backup power  generators on the parcel, the operator shall maintain a public website  announcing the times when the generators will be in operation. Finally, the  bill provides that any noise ordinance adopted by a locality shall set maximum  allowable sound levels for data centers, including by (i) using  alternative low frequency noise metrics and (ii) setting noise rules and  enforcement mechanisms in its zoning ordinance, separate from existing noise ordinances."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2025-sb1046"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled and ordered printed; Offered 01-08-2025 25104257D",
+      "date": "2025-01-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing",
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Referred to Committee on Local Government",
+      "date": "2025-01-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    },
+    {
+      "description": "Failed to report from Local Government with substitute (5-Y 6-N 4-A)",
+      "date": "2025-01-27",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-failure"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:51Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Danica A. Roem",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Danica A. Roem\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Prefiled and ordered printed; Offered 01-08-2025 25104257D",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20251/SB1046/text/SB1046",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-01-07",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20251/SB1046",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:51Z"
+  }
+}
