@@ -128,6 +128,10 @@
     "division_id": "ocd-division/country:us/state:va"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-29T16:35:52Z"
+    "logs_latest_update": "2026-11-29T16:35:52Z",
+    "text_extraction_unavailable": {
+      "reason": "placeholder_only",
+      "checked_at": "2026-11-29T17:25:55.474502Z"
+    }
   }
 }
