@@ -19,7 +19,7 @@ commits until the repo is locked read-only.
 
 ## Known gaps
 - No bill text: every bill version links to lis.virginia.gov's bill-details page, which holds no text, so there was nothing to extract. Getting the text from Virginia's own text pages is later work, as a correction.
-- 35 roll-call votes are missing: Govbot's formatter dropped each as a copy of another vote with the same bill, day, motion, chamber and counts, though each is a separately numbered roll call (e.g. HB 1595: Senate roll calls SV801 and SV804, both "Passed Senate with substitute", 39-0, on 2025-02-20). A fix to the formatter is in review; once it is merged they can be added as a correction.
+- 35 roll-call votes are missing: Govbot's formatter dropped each as a copy of another vote with the same bill, day, motion, chamber and counts, though each is a separately numbered roll call (e.g. HB 1595: Senate roll calls SV801 and SV804, both "Passed Senate with substitute", 39-0, on 2025-02-20). A fix to the formatter is planned; once it is in, they can be added as a correction.
 - 2 bills in OpenStates' bulk export are not here: HR 885 and HR 886 (commending resolutions, 2025-04-03).
 
 ## Layout
